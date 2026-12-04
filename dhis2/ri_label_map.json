@@ -1,0 +1,884 @@
+{
+  "data_set": "D8b6NdpAPFv",
+  "unscored_data_elements": [
+    "yevBm3aRq19"
+  ],
+  "cells": [
+    {
+      "data_element": "K4LB3bxabvR",
+      "category_option_combo": "QUkNMuyz5Qc",
+      "section": "B",
+      "label": "Children vaccinated | Boys | 0-11m"
+    },
+    {
+      "data_element": "K4LB3bxabvR",
+      "category_option_combo": "IM4zxmpQ2jy",
+      "section": "B",
+      "label": "Children vaccinated | Girls | 0-11m"
+    },
+    {
+      "data_element": "K4LB3bxabvR",
+      "category_option_combo": "UZMfVOHm7TG",
+      "section": "B",
+      "label": "Children vaccinated | Boys | 12-23m"
+    },
+    {
+      "data_element": "K4LB3bxabvR",
+      "category_option_combo": "no5nHlb4UZY",
+      "section": "B",
+      "label": "Children vaccinated | Girls | 12-23m"
+    },
+    {
+      "data_element": "K4LB3bxabvR",
+      "category_option_combo": "jLN5DG0d2U0",
+      "section": "B",
+      "label": "Children vaccinated | Boys | 24-59m"
+    },
+    {
+      "data_element": "K4LB3bxabvR",
+      "category_option_combo": "rvl05UWuiih",
+      "section": "B",
+      "label": "Children vaccinated | Girls | 24-59m"
+    },
+    {
+      "data_element": "lmjlXdESFpK",
+      "category_option_combo": "z5dr6v7Sof3",
+      "section": "C",
+      "label": "BCG | Boys"
+    },
+    {
+      "data_element": "lmjlXdESFpK",
+      "category_option_combo": "fXXdraBuvG0",
+      "section": "C",
+      "label": "BCG | Girls"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "KQ7ZtJDoosJ",
+      "section": "C",
+      "label": "OPV 0 | Boys"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "RzOzet4d0YB",
+      "section": "C",
+      "label": "OPV 0 | Girls"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "z5dr6v7Sof3",
+      "section": "C",
+      "label": "OPV 1 | Boys"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "fXXdraBuvG0",
+      "section": "C",
+      "label": "OPV 1 | Girls"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "hso5xkhau6f",
+      "section": "C",
+      "label": "OPV 2 | Boys"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "OevoZIbHdgz",
+      "section": "C",
+      "label": "OPV 2 | Girls"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "BguOiA8Txf0",
+      "section": "C",
+      "label": "OPV 3 | Boys"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "iGQcXfA8sg0",
+      "section": "C",
+      "label": "OPV 3 | Girls"
+    },
+    {
+      "data_element": "EBfASP4Qie2",
+      "category_option_combo": "z5dr6v7Sof3",
+      "section": "C",
+      "label": "IPV 1 | Boys"
+    },
+    {
+      "data_element": "EBfASP4Qie2",
+      "category_option_combo": "fXXdraBuvG0",
+      "section": "C",
+      "label": "IPV 1 | Girls"
+    },
+    {
+      "data_element": "EBfASP4Qie2",
+      "category_option_combo": "hso5xkhau6f",
+      "section": "C",
+      "label": "IPV 2 | Boys"
+    },
+    {
+      "data_element": "EBfASP4Qie2",
+      "category_option_combo": "OevoZIbHdgz",
+      "section": "C",
+      "label": "IPV 2 | Girls"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "z5dr6v7Sof3",
+      "section": "C",
+      "label": "Penta 1 | Boys"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "fXXdraBuvG0",
+      "section": "C",
+      "label": "Penta 1 | Girls"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "hso5xkhau6f",
+      "section": "C",
+      "label": "Penta 2 | Boys"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "OevoZIbHdgz",
+      "section": "C",
+      "label": "Penta 2 | Girls"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "BguOiA8Txf0",
+      "section": "C",
+      "label": "Penta 3 | Boys"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "iGQcXfA8sg0",
+      "section": "C",
+      "label": "Penta 3 | Girls"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "z5dr6v7Sof3",
+      "section": "C",
+      "label": "PCV 1 | Boys"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "fXXdraBuvG0",
+      "section": "C",
+      "label": "PCV 1 | Girls"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "hso5xkhau6f",
+      "section": "C",
+      "label": "PCV 2 | Boys"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "OevoZIbHdgz",
+      "section": "C",
+      "label": "PCV 2 | Girls"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "BguOiA8Txf0",
+      "section": "C",
+      "label": "PCV 3 | Boys"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "iGQcXfA8sg0",
+      "section": "C",
+      "label": "PCV 3 | Girls"
+    },
+    {
+      "data_element": "jmrkvipyuKe",
+      "category_option_combo": "z5dr6v7Sof3",
+      "section": "C",
+      "label": "Rota 1 | Boys"
+    },
+    {
+      "data_element": "jmrkvipyuKe",
+      "category_option_combo": "fXXdraBuvG0",
+      "section": "C",
+      "label": "Rota 1 | Girls"
+    },
+    {
+      "data_element": "jmrkvipyuKe",
+      "category_option_combo": "hso5xkhau6f",
+      "section": "C",
+      "label": "Rota 2 | Boys"
+    },
+    {
+      "data_element": "jmrkvipyuKe",
+      "category_option_combo": "OevoZIbHdgz",
+      "section": "C",
+      "label": "Rota 2 | Girls"
+    },
+    {
+      "data_element": "lmjlXdESFpK",
+      "category_option_combo": "gzG6um4LCzk",
+      "section": "D",
+      "label": "BCG | Boys"
+    },
+    {
+      "data_element": "lmjlXdESFpK",
+      "category_option_combo": "VvkGouIixwt",
+      "section": "D",
+      "label": "BCG | Girls"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "gzG6um4LCzk",
+      "section": "D",
+      "label": "OPV 1 | Boys"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "VvkGouIixwt",
+      "section": "D",
+      "label": "OPV 1 | Girls"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "RBh8aYFkF6x",
+      "section": "D",
+      "label": "OPV 2 | Boys"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "beLG27W45xv",
+      "section": "D",
+      "label": "OPV 2 | Girls"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "vVJM0ztRD0x",
+      "section": "D",
+      "label": "OPV 3 | Boys"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "Vvt6yRPqKfk",
+      "section": "D",
+      "label": "OPV 3 | Girls"
+    },
+    {
+      "data_element": "EBfASP4Qie2",
+      "category_option_combo": "gzG6um4LCzk",
+      "section": "D",
+      "label": "IPV 1 | Boys"
+    },
+    {
+      "data_element": "EBfASP4Qie2",
+      "category_option_combo": "VvkGouIixwt",
+      "section": "D",
+      "label": "IPV 1 | Girls"
+    },
+    {
+      "data_element": "EBfASP4Qie2",
+      "category_option_combo": "RBh8aYFkF6x",
+      "section": "D",
+      "label": "IPV 2 | Boys"
+    },
+    {
+      "data_element": "EBfASP4Qie2",
+      "category_option_combo": "beLG27W45xv",
+      "section": "D",
+      "label": "IPV 2 | Girls"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "gzG6um4LCzk",
+      "section": "D",
+      "label": "Penta 1 | Boys"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "VvkGouIixwt",
+      "section": "D",
+      "label": "Penta 1 | Girls"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "RBh8aYFkF6x",
+      "section": "D",
+      "label": "Penta 2 | Boys"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "beLG27W45xv",
+      "section": "D",
+      "label": "Penta 2 | Girls"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "vVJM0ztRD0x",
+      "section": "D",
+      "label": "Penta 3 | Boys"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "Vvt6yRPqKfk",
+      "section": "D",
+      "label": "Penta 3 | Girls"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "gzG6um4LCzk",
+      "section": "D",
+      "label": "PCV 1 | Boys"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "VvkGouIixwt",
+      "section": "D",
+      "label": "PCV 1 | Girls"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "RBh8aYFkF6x",
+      "section": "D",
+      "label": "PCV 2 | Boys"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "beLG27W45xv",
+      "section": "D",
+      "label": "PCV 2 | Girls"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "vVJM0ztRD0x",
+      "section": "D",
+      "label": "PCV 3 | Boys"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "Vvt6yRPqKfk",
+      "section": "D",
+      "label": "PCV 3 | Girls"
+    },
+    {
+      "data_element": "jmrkvipyuKe",
+      "category_option_combo": "gzG6um4LCzk",
+      "section": "D",
+      "label": "Rota 1 | Boys"
+    },
+    {
+      "data_element": "jmrkvipyuKe",
+      "category_option_combo": "VvkGouIixwt",
+      "section": "D",
+      "label": "Rota 1 | Girls"
+    },
+    {
+      "data_element": "jmrkvipyuKe",
+      "category_option_combo": "RBh8aYFkF6x",
+      "section": "D",
+      "label": "Rota 2 | Boys"
+    },
+    {
+      "data_element": "jmrkvipyuKe",
+      "category_option_combo": "beLG27W45xv",
+      "section": "D",
+      "label": "Rota 2 | Girls"
+    },
+    {
+      "data_element": "jKMk0zR0V5f",
+      "category_option_combo": "gzG6um4LCzk",
+      "section": "D",
+      "label": "MR 1 | Boys"
+    },
+    {
+      "data_element": "jKMk0zR0V5f",
+      "category_option_combo": "VvkGouIixwt",
+      "section": "D",
+      "label": "MR 1 | Girls"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "YZgl6t0nMpT",
+      "section": "E",
+      "label": "OPV 1 | Boys"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "XpY5UK3kei8",
+      "section": "E",
+      "label": "OPV 1 | Girls"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "YXkDXtYJ6V0",
+      "section": "E",
+      "label": "OPV 2 | Boys"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "ZSaZ4KF8W7z",
+      "section": "E",
+      "label": "OPV 2 | Girls"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "uZ4QQzppZ9X",
+      "section": "E",
+      "label": "OPV 3 | Boys"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "rDvIkiKsg99",
+      "section": "E",
+      "label": "OPV 3 | Girls"
+    },
+    {
+      "data_element": "EBfASP4Qie2",
+      "category_option_combo": "YZgl6t0nMpT",
+      "section": "E",
+      "label": "IPV 1 | Boys"
+    },
+    {
+      "data_element": "EBfASP4Qie2",
+      "category_option_combo": "XpY5UK3kei8",
+      "section": "E",
+      "label": "IPV 1 | Girls"
+    },
+    {
+      "data_element": "EBfASP4Qie2",
+      "category_option_combo": "YXkDXtYJ6V0",
+      "section": "E",
+      "label": "IPV 2 | Boys"
+    },
+    {
+      "data_element": "EBfASP4Qie2",
+      "category_option_combo": "ZSaZ4KF8W7z",
+      "section": "E",
+      "label": "IPV 2 | Girls"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "YZgl6t0nMpT",
+      "section": "E",
+      "label": "Penta 1 | Boys"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "XpY5UK3kei8",
+      "section": "E",
+      "label": "Penta 1 | Girls"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "YXkDXtYJ6V0",
+      "section": "E",
+      "label": "Penta 2 | Boys"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "ZSaZ4KF8W7z",
+      "section": "E",
+      "label": "Penta 2 | Girls"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "uZ4QQzppZ9X",
+      "section": "E",
+      "label": "Penta 3 | Boys"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "rDvIkiKsg99",
+      "section": "E",
+      "label": "Penta 3 | Girls"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "YZgl6t0nMpT",
+      "section": "E",
+      "label": "PCV 1 | Boys"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "XpY5UK3kei8",
+      "section": "E",
+      "label": "PCV 1 | Girls"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "YXkDXtYJ6V0",
+      "section": "E",
+      "label": "PCV 2 | Boys"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "ZSaZ4KF8W7z",
+      "section": "E",
+      "label": "PCV 2 | Girls"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "uZ4QQzppZ9X",
+      "section": "E",
+      "label": "PCV 3 | Boys"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "rDvIkiKsg99",
+      "section": "E",
+      "label": "PCV 3 | Girls"
+    },
+    {
+      "data_element": "jmrkvipyuKe",
+      "category_option_combo": "YZgl6t0nMpT",
+      "section": "E",
+      "label": "Rota 1 | Boys"
+    },
+    {
+      "data_element": "jmrkvipyuKe",
+      "category_option_combo": "XpY5UK3kei8",
+      "section": "E",
+      "label": "Rota 1 | Girls"
+    },
+    {
+      "data_element": "jmrkvipyuKe",
+      "category_option_combo": "YXkDXtYJ6V0",
+      "section": "E",
+      "label": "Rota 2 | Boys"
+    },
+    {
+      "data_element": "jmrkvipyuKe",
+      "category_option_combo": "ZSaZ4KF8W7z",
+      "section": "E",
+      "label": "Rota 2 | Girls"
+    },
+    {
+      "data_element": "jKMk0zR0V5f",
+      "category_option_combo": "YZgl6t0nMpT",
+      "section": "E",
+      "label": "MR 1 | Boys"
+    },
+    {
+      "data_element": "jKMk0zR0V5f",
+      "category_option_combo": "XpY5UK3kei8",
+      "section": "E",
+      "label": "MR 1 | Girls"
+    },
+    {
+      "data_element": "jKMk0zR0V5f",
+      "category_option_combo": "YXkDXtYJ6V0",
+      "section": "E",
+      "label": "MR 2 | Boys"
+    },
+    {
+      "data_element": "jKMk0zR0V5f",
+      "category_option_combo": "ZSaZ4KF8W7z",
+      "section": "E",
+      "label": "MR 2 | Girls"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "HE2t8jZgJyF",
+      "section": "F",
+      "label": "OPV 1 | Boys"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "dPy1vhVwrgg",
+      "section": "F",
+      "label": "OPV 1 | Girls"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "fjSHKUTcsGK",
+      "section": "F",
+      "label": "OPV 2 | Boys"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "IJvuL5SfZae",
+      "section": "F",
+      "label": "OPV 2 | Girls"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "XxkAx4GgTCl",
+      "section": "F",
+      "label": "OPV 3 | Boys"
+    },
+    {
+      "data_element": "kqaoGw8lMNX",
+      "category_option_combo": "Fm1hWbfzG2T",
+      "section": "F",
+      "label": "OPV 3 | Girls"
+    },
+    {
+      "data_element": "EBfASP4Qie2",
+      "category_option_combo": "HE2t8jZgJyF",
+      "section": "F",
+      "label": "IPV 1 | Boys"
+    },
+    {
+      "data_element": "EBfASP4Qie2",
+      "category_option_combo": "dPy1vhVwrgg",
+      "section": "F",
+      "label": "IPV 1 | Girls"
+    },
+    {
+      "data_element": "EBfASP4Qie2",
+      "category_option_combo": "fjSHKUTcsGK",
+      "section": "F",
+      "label": "IPV 2 | Boys"
+    },
+    {
+      "data_element": "EBfASP4Qie2",
+      "category_option_combo": "IJvuL5SfZae",
+      "section": "F",
+      "label": "IPV 2 | Girls"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "HE2t8jZgJyF",
+      "section": "F",
+      "label": "Penta 1 | Boys"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "dPy1vhVwrgg",
+      "section": "F",
+      "label": "Penta 1 | Girls"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "fjSHKUTcsGK",
+      "section": "F",
+      "label": "Penta 2 | Boys"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "IJvuL5SfZae",
+      "section": "F",
+      "label": "Penta 2 | Girls"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "XxkAx4GgTCl",
+      "section": "F",
+      "label": "Penta 3 | Boys"
+    },
+    {
+      "data_element": "I4tn1B0EpY7",
+      "category_option_combo": "Fm1hWbfzG2T",
+      "section": "F",
+      "label": "Penta 3 | Girls"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "HE2t8jZgJyF",
+      "section": "F",
+      "label": "PCV 1 | Boys"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "dPy1vhVwrgg",
+      "section": "F",
+      "label": "PCV 1 | Girls"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "fjSHKUTcsGK",
+      "section": "F",
+      "label": "PCV 2 | Boys"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "IJvuL5SfZae",
+      "section": "F",
+      "label": "PCV 2 | Girls"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "XxkAx4GgTCl",
+      "section": "F",
+      "label": "PCV 3 | Boys"
+    },
+    {
+      "data_element": "YCDtYbxcbyZ",
+      "category_option_combo": "Fm1hWbfzG2T",
+      "section": "F",
+      "label": "PCV 3 | Girls"
+    },
+    {
+      "data_element": "jKMk0zR0V5f",
+      "category_option_combo": "HE2t8jZgJyF",
+      "section": "F",
+      "label": "MR 1 | Boys"
+    },
+    {
+      "data_element": "jKMk0zR0V5f",
+      "category_option_combo": "dPy1vhVwrgg",
+      "section": "F",
+      "label": "MR 1 | Girls"
+    },
+    {
+      "data_element": "jKMk0zR0V5f",
+      "category_option_combo": "fjSHKUTcsGK",
+      "section": "F",
+      "label": "MR 2 | Boys"
+    },
+    {
+      "data_element": "jKMk0zR0V5f",
+      "category_option_combo": "IJvuL5SfZae",
+      "section": "F",
+      "label": "MR 2 | Girls"
+    },
+    {
+      "data_element": "rJ8fKQzh4mE",
+      "category_option_combo": "Q3HRYRKQwNt",
+      "section": "G",
+      "label": "Long waiting times"
+    },
+    {
+      "data_element": "rJ8fKQzh4mE",
+      "category_option_combo": "ktVthTgd1WX",
+      "section": "G",
+      "label": "Unwell child"
+    },
+    {
+      "data_element": "rJ8fKQzh4mE",
+      "category_option_combo": "zuqOib5ufrw",
+      "section": "G",
+      "label": "Vaccine stockouts"
+    },
+    {
+      "data_element": "rJ8fKQzh4mE",
+      "category_option_combo": "fTx7gbjOnhA",
+      "section": "G",
+      "label": "Fear of injection"
+    },
+    {
+      "data_element": "rJ8fKQzh4mE",
+      "category_option_combo": "o3dEdaWNdbo",
+      "section": "G",
+      "label": "Need to open multi dose vial"
+    },
+    {
+      "data_element": "rJ8fKQzh4mE",
+      "category_option_combo": "A0Sk2fnc2EP",
+      "section": "G",
+      "label": "Fear of adverse effect"
+    },
+    {
+      "data_element": "rJ8fKQzh4mE",
+      "category_option_combo": "FDweGDw4PE1",
+      "section": "G",
+      "label": "Other"
+    },
+    {
+      "data_element": "rJ8fKQzh4mE",
+      "category_option_combo": "Y7WmjqnoWmd",
+      "section": "G",
+      "label": "Caregiver refusal"
+    },
+    {
+      "data_element": "toqcHuyaz45",
+      "category_option_combo": "YqofnU53TDR",
+      "section": "H",
+      "label": "BCG | Issued"
+    },
+    {
+      "data_element": "toqcHuyaz45",
+      "category_option_combo": "vgNptm2GXdG",
+      "section": "H",
+      "label": "BCG | Returned"
+    },
+    {
+      "data_element": "rwU8QAWxoTv",
+      "category_option_combo": "YqofnU53TDR",
+      "section": "H",
+      "label": "Penta | Issued"
+    },
+    {
+      "data_element": "rwU8QAWxoTv",
+      "category_option_combo": "vgNptm2GXdG",
+      "section": "H",
+      "label": "Penta | Returned"
+    },
+    {
+      "data_element": "OuD4J0IeSvn",
+      "category_option_combo": "YqofnU53TDR",
+      "section": "H",
+      "label": "OPV | Issued"
+    },
+    {
+      "data_element": "OuD4J0IeSvn",
+      "category_option_combo": "vgNptm2GXdG",
+      "section": "H",
+      "label": "OPV | Returned"
+    },
+    {
+      "data_element": "CqOqDOHGznY",
+      "category_option_combo": "YqofnU53TDR",
+      "section": "H",
+      "label": "IPV | Issued"
+    },
+    {
+      "data_element": "CqOqDOHGznY",
+      "category_option_combo": "vgNptm2GXdG",
+      "section": "H",
+      "label": "IPV | Returned"
+    },
+    {
+      "data_element": "pVeUi7Qy0o5",
+      "category_option_combo": "YqofnU53TDR",
+      "section": "H",
+      "label": "MR | Issued"
+    },
+    {
+      "data_element": "pVeUi7Qy0o5",
+      "category_option_combo": "vgNptm2GXdG",
+      "section": "H",
+      "label": "MR | Returned"
+    },
+    {
+      "data_element": "GhnAXM6c7ky",
+      "category_option_combo": "YqofnU53TDR",
+      "section": "H",
+      "label": "PCV | Issued"
+    },
+    {
+      "data_element": "GhnAXM6c7ky",
+      "category_option_combo": "vgNptm2GXdG",
+      "section": "H",
+      "label": "PCV | Returned"
+    },
+    {
+      "data_element": "W0XnhMv3wTc",
+      "category_option_combo": "YqofnU53TDR",
+      "section": "H",
+      "label": "Rota | Issued"
+    },
+    {
+      "data_element": "W0XnhMv3wTc",
+      "category_option_combo": "vgNptm2GXdG",
+      "section": "H",
+      "label": "Rota | Returned"
+    },
+    {
+      "data_element": "EZ3CFfBUFMS",
+      "category_option_combo": "YqofnU53TDR",
+      "section": "H",
+      "label": "Td | Issued"
+    },
+    {
+      "data_element": "EZ3CFfBUFMS",
+      "category_option_combo": "vgNptm2GXdG",
+      "section": "H",
+      "label": "Td | Returned"
+    }
+  ]
+}

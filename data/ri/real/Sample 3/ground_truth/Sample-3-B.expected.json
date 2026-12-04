@@ -1,0 +1,29 @@
+{
+  "section": "B - Children vaccinated",
+  "fields": [
+    {
+      "label": "Children vaccinated | Boys | 0-11m",
+      "value": "9"
+    },
+    {
+      "label": "Children vaccinated | Girls | 0-11m",
+      "value": "6"
+    },
+    {
+      "label": "Children vaccinated | Boys | 12-23m",
+      "value": "10"
+    },
+    {
+      "label": "Children vaccinated | Girls | 12-23m",
+      "value": "7"
+    },
+    {
+      "label": "Children vaccinated | Boys | 24-59m",
+      "value": "2"
+    },
+    {
+      "label": "Children vaccinated | Girls | 24-59m",
+      "value": "1"
+    }
+  ]
+}

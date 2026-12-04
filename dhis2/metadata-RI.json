@@ -1,0 +1,5145 @@
+{
+    "system": {
+        "id": "2f564ae9-b4c3-40bb-84d0-142b5a087346",
+        "rev": "9d7f88a",
+        "version": "2.42.5.1",
+        "date": "2026-12-04T10:16:28.680+0300"
+    },
+    "categories": [
+        {
+            "name": "Sex",
+            "created": "2025-08-26T11:45:48.578",
+            "lastUpdated": "2026-08-11T10:24:06.411",
+            "translations": [],
+            "createdBy": {
+                "id": "M5zQapPyTZI",
+                "code": "admin",
+                "name": "admin admin",
+                "displayName": "admin admin",
+                "username": "admin"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "M5zQapPyTZI",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "Sex",
+            "dataDimensionType": "DISAGGREGATION",
+            "dataDimension": true,
+            "categoryOptions": [
+                {
+                    "id": "a0KEL5syQmE"
+                },
+                {
+                    "id": "pw7jGvp3X1R"
+                }
+            ],
+            "id": "DDoxJ9o7r9Z",
+            "attributeValues": []
+        },
+        {
+            "name": "Session type",
+            "created": "2025-10-23T14:25:56.578",
+            "lastUpdated": "2026-08-11T10:24:06.412",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "Session type",
+            "dataDimensionType": "ATTRIBUTE",
+            "dataDimension": true,
+            "categoryOptions": [
+                {
+                    "id": "SrLA4lul0j9"
+                },
+                {
+                    "id": "MIx4lop0g6t"
+                },
+                {
+                    "id": "cislGM4JO6D"
+                },
+                {
+                    "id": "aBtQ8Spp9Oc"
+                },
+                {
+                    "id": "SXBMCguRGdg"
+                },
+                {
+                    "id": "yQJvr7OUigf"
+                },
+                {
+                    "id": "KIwK4jS7DsG"
+                }
+            ],
+            "id": "PkjODBHpV51",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose # (default)",
+            "created": "2025-10-20T06:40:48.155",
+            "lastUpdated": "2026-08-11T10:24:06.412",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "Dose # (default)",
+            "dataDimensionType": "DISAGGREGATION",
+            "dataDimension": true,
+            "categoryOptions": [
+                {
+                    "id": "amq9RzBc84f"
+                },
+                {
+                    "id": "siRzrZEclts"
+                },
+                {
+                    "id": "GpkWGXCGRkR"
+                },
+                {
+                    "id": "or5qtKPIG0q"
+                }
+            ],
+            "id": "oEp3sKBhqzI",
+            "attributeValues": []
+        },
+        {
+            "name": "Age group (Routine Immunization)",
+            "created": "2025-10-20T07:21:51.976",
+            "lastUpdated": "2026-08-11T10:24:06.412",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "Age group (Routine Immunization)",
+            "description": "Age group (Routine Immunization)",
+            "dataDimensionType": "DISAGGREGATION",
+            "dataDimension": true,
+            "categoryOptions": [
+                {
+                    "id": "tIkrUXGj4lA"
+                },
+                {
+                    "id": "pw4hsVEuHz9"
+                },
+                {
+                    "id": "TfFLSJkEYH5"
+                }
+            ],
+            "id": "dnKwiuuw9en",
+            "attributeValues": []
+        },
+        {
+            "name": "Missed opportunities for vaccination",
+            "created": "2026-06-11T10:45:11.225",
+            "lastUpdated": "2026-06-11T10:45:11.225",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "Missed opportunities for vaccination",
+            "dataDimensionType": "DISAGGREGATION",
+            "dataDimension": true,
+            "categoryOptions": [
+                {
+                    "id": "JOqS0px033f"
+                },
+                {
+                    "id": "N6heFnH01ij"
+                },
+                {
+                    "id": "RDOwOWNCbUc"
+                },
+                {
+                    "id": "JIPAfJSMa36"
+                },
+                {
+                    "id": "z6zFg2fo9co"
+                },
+                {
+                    "id": "RCpJgPJsaVV"
+                },
+                {
+                    "id": "w16gA8cyi4H"
+                },
+                {
+                    "id": "oDrrZrPPpcB"
+                }
+            ],
+            "id": "MyPBYe88cjr",
+            "attributeValues": []
+        },
+        {
+            "name": "Inventory group",
+            "created": "2025-10-20T06:51:12.617",
+            "lastUpdated": "2026-08-11T10:24:06.412",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "Inventory group",
+            "dataDimensionType": "DISAGGREGATION",
+            "dataDimension": true,
+            "categoryOptions": [
+                {
+                    "id": "hK3G2jNhEPA"
+                },
+                {
+                    "id": "KmP0qks9xfn"
+                }
+            ],
+            "id": "JiRKLwRkjLq",
+            "attributeValues": []
+        },
+        {
+            "name": "Age group (Routine Immunization v2)",
+            "created": "2026-06-11T10:46:59.217",
+            "lastUpdated": "2026-06-11T10:46:59.217",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "Age group (Routine Immunization v2)",
+            "description": "Age group (Routine Immunization v2)",
+            "dataDimensionType": "DISAGGREGATION",
+            "dataDimension": true,
+            "categoryOptions": [
+                {
+                    "id": "qdcRGqDacNP"
+                },
+                {
+                    "id": "fOjBwoaYF89"
+                },
+                {
+                    "id": "pw4hsVEuHz9"
+                },
+                {
+                    "id": "TfFLSJkEYH5"
+                }
+            ],
+            "id": "dcwSk6Saqa6",
+            "attributeValues": []
+        },
+        {
+            "code": "default",
+            "name": "default",
+            "created": "2025-07-11T16:13:06.631",
+            "lastUpdated": "2026-11-24T06:42:35.625",
+            "translations": [],
+            "sharing": {
+                "owner": "XXXXXSystem",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "default",
+            "dataDimensionType": "DISAGGREGATION",
+            "dataDimension": false,
+            "categoryOptions": [
+                {
+                    "id": "xYerKDKCefk"
+                }
+            ],
+            "id": "GLevLNI9wkl",
+            "attributeValues": []
+        }
+    ],
+    "categoryCombos": [
+        {
+            "name": "Missed opportunities for vaccination",
+            "created": "2026-06-12T12:38:22.756",
+            "lastUpdated": "2026-06-12T12:38:22.756",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "categories": [
+                {
+                    "id": "MyPBYe88cjr"
+                }
+            ],
+            "dataDimensionType": "DISAGGREGATION",
+            "skipTotal": false,
+            "id": "Vhg6Jhh0v9Q"
+        },
+        {
+            "name": "Age group (Routine Immunization); Sex (Default)",
+            "created": "2025-10-20T07:57:12.767",
+            "lastUpdated": "2026-08-11T10:24:06.477",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "categories": [
+                {
+                    "id": "DDoxJ9o7r9Z"
+                },
+                {
+                    "id": "dnKwiuuw9en"
+                }
+            ],
+            "dataDimensionType": "DISAGGREGATION",
+            "skipTotal": false,
+            "id": "klbMUhCPGB2"
+        },
+        {
+            "name": "Session type",
+            "created": "2025-10-23T14:26:10.136",
+            "lastUpdated": "2026-08-11T10:24:06.477",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "categories": [
+                {
+                    "id": "PkjODBHpV51"
+                }
+            ],
+            "dataDimensionType": "ATTRIBUTE",
+            "skipTotal": false,
+            "id": "wHSr9FZ0VV7"
+        },
+        {
+            "code": "Inventory group",
+            "name": "Inventory group",
+            "created": "2025-10-20T07:31:49.985",
+            "lastUpdated": "2026-08-11T10:24:06.477",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "categories": [
+                {
+                    "id": "JiRKLwRkjLq"
+                }
+            ],
+            "dataDimensionType": "DISAGGREGATION",
+            "skipTotal": false,
+            "id": "ZM1Oz2k8inO"
+        },
+        {
+            "name": "Dose # (default); Age group (Routine Immunization v2); Sex (Default)",
+            "created": "2026-07-01T15:42:24.619",
+            "lastUpdated": "2026-07-01T17:09:37.994",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "categories": [
+                {
+                    "id": "oEp3sKBhqzI"
+                },
+                {
+                    "id": "dcwSk6Saqa6"
+                },
+                {
+                    "id": "DDoxJ9o7r9Z"
+                }
+            ],
+            "dataDimensionType": "DISAGGREGATION",
+            "skipTotal": false,
+            "id": "lFniNzrGZJi"
+        },
+        {
+            "code": "default",
+            "name": "default",
+            "created": "2025-07-11T16:13:06.632",
+            "lastUpdated": "2025-07-11T16:13:06.634",
+            "translations": [],
+            "sharing": {
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "categories": [
+                {
+                    "id": "GLevLNI9wkl"
+                }
+            ],
+            "dataDimensionType": "DISAGGREGATION",
+            "skipTotal": false,
+            "id": "bjDvmb4bfuf"
+        }
+    ],
+    "categoryOptions": [
+        {
+            "name": "0-5 months",
+            "created": "2026-06-11T09:42:29.309",
+            "lastUpdated": "2026-07-29T10:51:19.529",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "0-5 months",
+            "formName": "0-5 months",
+            "organisationUnits": [],
+            "id": "qdcRGqDacNP",
+            "attributeValues": []
+        },
+        {
+            "name": "Female",
+            "created": "2025-08-26T11:44:50.656",
+            "lastUpdated": "2026-08-11T10:24:06.296",
+            "translations": [],
+            "createdBy": {
+                "id": "M5zQapPyTZI",
+                "code": "admin",
+                "name": "admin admin",
+                "displayName": "admin admin",
+                "username": "admin"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "M5zQapPyTZI",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Female",
+            "organisationUnits": [],
+            "id": "pw7jGvp3X1R",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 3",
+            "created": "2025-10-17T19:33:45.154",
+            "lastUpdated": "2026-08-11T10:24:06.296",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Dose 3",
+            "formName": "Dose 3",
+            "organisationUnits": [],
+            "id": "or5qtKPIG0q",
+            "attributeValues": []
+        },
+        {
+            "name": "Health camp",
+            "created": "2026-06-23T04:52:24.657",
+            "lastUpdated": "2026-08-11T10:24:06.296",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "MsFbcOCcJIM": {
+                        "displayName": "Data Verification & Analysis",
+                        "access": "rwrw----",
+                        "id": "MsFbcOCcJIM"
+                    },
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Health camp",
+            "formName": "Health camp",
+            "organisationUnits": [],
+            "id": "cislGM4JO6D",
+            "attributeValues": []
+        },
+        {
+            "name": "Fixed/Facility",
+            "created": "2025-10-17T19:30:15.399",
+            "lastUpdated": "2026-08-11T10:24:06.296",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "MsFbcOCcJIM": {
+                        "displayName": "Data Verification & Analysis",
+                        "access": "rwrw----",
+                        "id": "MsFbcOCcJIM"
+                    },
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Fixed/Facility",
+            "formName": "Fixed/Facility",
+            "organisationUnits": [],
+            "id": "SrLA4lul0j9",
+            "attributeValues": []
+        },
+        {
+            "name": "24-59 months",
+            "created": "2025-10-17T19:45:19.644",
+            "lastUpdated": "2026-08-11T10:24:06.296",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "24-59 months",
+            "formName": "24-59 months",
+            "organisationUnits": [],
+            "id": "TfFLSJkEYH5",
+            "attributeValues": []
+        },
+        {
+            "name": "Long waiting times",
+            "created": "2025-10-17T19:39:52.181",
+            "lastUpdated": "2026-08-11T10:24:06.296",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Long waiting times",
+            "formName": "Long waiting times",
+            "organisationUnits": [],
+            "id": "JOqS0px033f",
+            "attributeValues": []
+        },
+        {
+            "name": "Fear of injection",
+            "created": "2026-06-11T09:57:14.791",
+            "lastUpdated": "2026-07-29T10:51:19.533",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Fear of injection",
+            "formName": "Fear of injection",
+            "organisationUnits": [],
+            "id": "z6zFg2fo9co",
+            "attributeValues": []
+        },
+        {
+            "code": "Dose 0",
+            "name": "Dose 0",
+            "created": "2025-10-20T06:41:55.092",
+            "lastUpdated": "2026-08-11T10:24:06.296",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Dose 0",
+            "organisationUnits": [],
+            "id": "amq9RzBc84f",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 1",
+            "created": "2025-10-17T19:32:57.145",
+            "lastUpdated": "2026-08-11T10:24:06.296",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Dose 1",
+            "formName": "Dose 1",
+            "organisationUnits": [],
+            "id": "siRzrZEclts",
+            "attributeValues": []
+        },
+        {
+            "name": "Other",
+            "created": "2025-10-17T19:41:55.691",
+            "lastUpdated": "2026-08-11T10:24:06.296",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Other",
+            "formName": "Other",
+            "organisationUnits": [],
+            "id": "oDrrZrPPpcB",
+            "attributeValues": []
+        },
+        {
+            "name": "Returned/Remaining",
+            "created": "2025-10-17T19:35:49.449",
+            "lastUpdated": "2026-08-11T10:24:06.296",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Returned/Remaining",
+            "formName": "Returned/Remaining",
+            "organisationUnits": [],
+            "id": "KmP0qks9xfn",
+            "attributeValues": []
+        },
+        {
+            "name": "6-11 months",
+            "created": "2025-10-17T19:46:13.295",
+            "lastUpdated": "2026-08-05T12:05:23.620",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "6-11 months",
+            "formName": "6-11 months",
+            "organisationUnits": [],
+            "id": "fOjBwoaYF89",
+            "attributeValues": []
+        },
+        {
+            "name": "Transit pt",
+            "created": "2025-10-17T19:31:10.560",
+            "lastUpdated": "2026-08-11T10:24:06.297",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "MsFbcOCcJIM": {
+                        "displayName": "Data Verification & Analysis",
+                        "access": "rwrw----",
+                        "id": "MsFbcOCcJIM"
+                    },
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Transit pt",
+            "formName": "Transit pt",
+            "organisationUnits": [],
+            "id": "aBtQ8Spp9Oc",
+            "attributeValues": []
+        },
+        {
+            "name": "Need to open multi dose vial",
+            "created": "2026-06-11T09:56:07.332",
+            "lastUpdated": "2026-07-29T10:51:19.535",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Need to open multi dose vial",
+            "formName": "Need to open multi dose vial",
+            "organisationUnits": [],
+            "id": "RDOwOWNCbUc",
+            "attributeValues": []
+        },
+        {
+            "name": "0-11 months default or 6-11 months (zero-dose)",
+            "created": "2025-10-17T19:45:02.188",
+            "lastUpdated": "2026-08-11T10:24:06.297",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "0-11 months default or 6-11 months (zero-dose)",
+            "formName": "0-11 months",
+            "organisationUnits": [],
+            "id": "tIkrUXGj4lA",
+            "attributeValues": []
+        },
+        {
+            "name": "Campaign",
+            "created": "2025-10-17T19:31:31.180",
+            "lastUpdated": "2026-08-11T10:24:06.297",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "MsFbcOCcJIM": {
+                        "displayName": "Data Verification & Analysis",
+                        "access": "rwrw----",
+                        "id": "MsFbcOCcJIM"
+                    },
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Campaign",
+            "formName": "Campaign",
+            "organisationUnits": [],
+            "id": "SXBMCguRGdg",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 2",
+            "created": "2025-10-17T19:33:28.066",
+            "lastUpdated": "2026-08-11T10:24:06.297",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Dose 2",
+            "formName": "Dose 2",
+            "organisationUnits": [],
+            "id": "GpkWGXCGRkR",
+            "attributeValues": []
+        },
+        {
+            "code": "default",
+            "name": "default",
+            "created": "2025-07-11T16:13:06.629",
+            "lastUpdated": "2025-07-11T16:13:06.634",
+            "translations": [],
+            "sharing": {
+                "owner": "XXXXXSystem",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rwrw----"
+            },
+            "shortName": "default",
+            "organisationUnits": [],
+            "id": "xYerKDKCefk",
+            "attributeValues": []
+        },
+        {
+            "name": "Not filled",
+            "created": "2025-10-17T19:31:46.420",
+            "lastUpdated": "2026-08-11T10:24:06.297",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Not filled",
+            "formName": "Not filled",
+            "organisationUnits": [],
+            "id": "yQJvr7OUigf",
+            "attributeValues": []
+        },
+        {
+            "name": "Unwell child",
+            "created": "2026-06-11T09:56:34.295",
+            "lastUpdated": "2026-07-29T10:51:19.537",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Unwell child",
+            "formName": "Unwell child",
+            "organisationUnits": [],
+            "id": "JIPAfJSMa36",
+            "attributeValues": []
+        },
+        {
+            "name": "Unclear",
+            "created": "2025-10-17T19:32:04.370",
+            "lastUpdated": "2026-08-11T10:24:06.297",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Unclear",
+            "formName": "Unclear",
+            "organisationUnits": [],
+            "id": "KIwK4jS7DsG",
+            "attributeValues": []
+        },
+        {
+            "name": "12-23 months",
+            "created": "2025-10-17T19:46:33.751",
+            "lastUpdated": "2026-08-11T10:24:06.297",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "12-23 months",
+            "formName": "12-23 months",
+            "organisationUnits": [],
+            "id": "pw4hsVEuHz9",
+            "attributeValues": []
+        },
+        {
+            "name": "Male",
+            "created": "2025-08-26T11:45:09.239",
+            "lastUpdated": "2026-08-11T10:24:06.297",
+            "translations": [],
+            "createdBy": {
+                "id": "M5zQapPyTZI",
+                "code": "admin",
+                "name": "admin admin",
+                "displayName": "admin admin",
+                "username": "admin"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "M5zQapPyTZI",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Male",
+            "organisationUnits": [],
+            "id": "a0KEL5syQmE",
+            "attributeValues": []
+        },
+        {
+            "name": "Caregiver refusal",
+            "created": "2026-06-11T09:58:09.472",
+            "lastUpdated": "2026-07-29T10:51:19.532",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Caregiver refusal",
+            "formName": "Caregiver refusal",
+            "organisationUnits": [],
+            "id": "w16gA8cyi4H",
+            "attributeValues": []
+        },
+        {
+            "name": "Vaccine stockouts",
+            "created": "2026-06-11T09:43:58.424",
+            "lastUpdated": "2026-07-29T10:51:19.537",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Vaccine stockouts",
+            "formName": "Vaccine stockouts",
+            "organisationUnits": [],
+            "id": "N6heFnH01ij",
+            "attributeValues": []
+        },
+        {
+            "name": "Issued",
+            "created": "2025-10-17T19:35:29.148",
+            "lastUpdated": "2026-08-11T10:24:06.297",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Issued",
+            "formName": "Issued",
+            "organisationUnits": [],
+            "id": "hK3G2jNhEPA",
+            "attributeValues": []
+        },
+        {
+            "name": "Outreach/Mobile",
+            "created": "2025-10-17T19:30:33.483",
+            "lastUpdated": "2026-08-11T10:24:06.297",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "MsFbcOCcJIM": {
+                        "displayName": "Data Verification & Analysis",
+                        "access": "rwrw----",
+                        "id": "MsFbcOCcJIM"
+                    },
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Outreach/Mobile",
+            "formName": "Outreach/Mobile",
+            "organisationUnits": [],
+            "id": "MIx4lop0g6t",
+            "attributeValues": []
+        },
+        {
+            "name": "Fear of adverse effect;",
+            "created": "2026-06-11T09:57:40.568",
+            "lastUpdated": "2026-07-29T10:51:19.533",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "rwrw----"
+            },
+            "shortName": "Fear of adverse effect;",
+            "formName": "Fear of adverse effect;",
+            "organisationUnits": [],
+            "id": "RCpJgPJsaVV",
+            "attributeValues": []
+        }
+    ],
+    "dataSets": [
+        {
+            "code": "RI v2",
+            "name": "RI v2",
+            "created": "2026-06-12T12:34:56.826",
+            "lastUpdated": "2026-11-12T19:41:53.232",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "J2ZYem4lb9I",
+                "code": null,
+                "name": "Eric Chingalo",
+                "displayName": "Eric Chingalo",
+                "username": "eric"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {
+                    "F27gBQHQv4F": {
+                        "displayName": "Technical partner",
+                        "access": "rwrw----",
+                        "id": "F27gBQHQv4F"
+                    },
+                    "MsFbcOCcJIM": {
+                        "displayName": "Data Verification & Analysis",
+                        "access": "rwrw----",
+                        "id": "MsFbcOCcJIM"
+                    },
+                    "Vj1Dqqyc9Mi": {
+                        "displayName": "Data Clerks",
+                        "access": "rwrw----",
+                        "id": "Vj1Dqqyc9Mi"
+                    }
+                },
+                "public": "--------"
+            },
+            "shortName": "RI",
+            "legendSets": [],
+            "periodType": "Daily",
+            "dataInputPeriods": [],
+            "dataSetElements": [
+                {
+                    "dataSet": {
+                        "id": "D8b6NdpAPFv"
+                    },
+                    "dataElement": {
+                        "id": "jKMk0zR0V5f"
+                    }
+                },
+                {
+                    "dataSet": {
+                        "id": "D8b6NdpAPFv"
+                    },
+                    "dataElement": {
+                        "id": "K4LB3bxabvR"
+                    }
+                },
+                {
+                    "dataSet": {
+                        "id": "D8b6NdpAPFv"
+                    },
+                    "dataElement": {
+                        "id": "EZ3CFfBUFMS"
+                    }
+                },
+                {
+                    "dataSet": {
+                        "id": "D8b6NdpAPFv"
+                    },
+                    "dataElement": {
+                        "id": "CqOqDOHGznY"
+                    }
+                },
+                {
+                    "dataSet": {
+                        "id": "D8b6NdpAPFv"
+                    },
+                    "dataElement": {
+                        "id": "yevBm3aRq19"
+                    }
+                },
+                {
+                    "dataSet": {
+                        "id": "D8b6NdpAPFv"
+                    },
+                    "dataElement": {
+                        "id": "jmrkvipyuKe"
+                    }
+                },
+                {
+                    "dataSet": {
+                        "id": "D8b6NdpAPFv"
+                    },
+                    "dataElement": {
+                        "id": "lmjlXdESFpK"
+                    }
+                },
+                {
+                    "dataSet": {
+                        "id": "D8b6NdpAPFv"
+                    },
+                    "dataElement": {
+                        "id": "toqcHuyaz45"
+                    }
+                },
+                {
+                    "dataSet": {
+                        "id": "D8b6NdpAPFv"
+                    },
+                    "dataElement": {
+                        "id": "pVeUi7Qy0o5"
+                    }
+                },
+                {
+                    "dataSet": {
+                        "id": "D8b6NdpAPFv"
+                    },
+                    "dataElement": {
+                        "id": "kqaoGw8lMNX"
+                    }
+                },
+                {
+                    "dataSet": {
+                        "id": "D8b6NdpAPFv"
+                    },
+                    "dataElement": {
+                        "id": "EBfASP4Qie2"
+                    }
+                },
+                {
+                    "dataSet": {
+                        "id": "D8b6NdpAPFv"
+                    },
+                    "dataElement": {
+                        "id": "rwU8QAWxoTv"
+                    }
+                },
+                {
+                    "dataSet": {
+                        "id": "D8b6NdpAPFv"
+                    },
+                    "dataElement": {
+                        "id": "W0XnhMv3wTc"
+                    }
+                },
+                {
+                    "dataSet": {
+                        "id": "D8b6NdpAPFv"
+                    },
+                    "dataElement": {
+                        "id": "rJ8fKQzh4mE"
+                    }
+                },
+                {
+                    "dataSet": {
+                        "id": "D8b6NdpAPFv"
+                    },
+                    "dataElement": {
+                        "id": "GhnAXM6c7ky"
+                    }
+                },
+                {
+                    "dataSet": {
+                        "id": "D8b6NdpAPFv"
+                    },
+                    "dataElement": {
+                        "id": "I4tn1B0EpY7"
+                    }
+                },
+                {
+                    "dataSet": {
+                        "id": "D8b6NdpAPFv"
+                    },
+                    "dataElement": {
+                        "id": "YCDtYbxcbyZ"
+                    }
+                },
+                {
+                    "dataSet": {
+                        "id": "D8b6NdpAPFv"
+                    },
+                    "dataElement": {
+                        "id": "OuD4J0IeSvn"
+                    }
+                }
+            ],
+            "indicators": [],
+            "compulsoryDataElementOperands": [
+                {
+                    "name": "RI2_Bacillus Calmette-Guérin (BCG) Inventory Issued",
+                    "created": "2026-12-04T10:16:28.835",
+                    "lastUpdated": "2026-12-04T10:16:28.835",
+                    "translations": [],
+                    "favorites": [],
+                    "sharing": {
+                        "external": false,
+                        "users": {},
+                        "userGroups": {}
+                    },
+                    "shortName": "Bacillus Calmette-Guérin (BCG) Inventory Issued",
+                    "dimensionItemType": "DATA_ELEMENT_OPERAND",
+                    "legendSets": [],
+                    "aggregationType": "SUM",
+                    "dataElement": {
+                        "id": "toqcHuyaz45"
+                    },
+                    "categoryOptionCombo": {
+                        "id": "YqofnU53TDR"
+                    },
+                    "displayName": "RI2_Bacillus Calmette-Guérin (BCG) Inventory Issued",
+                    "dimensionItem": "toqcHuyaz45.YqofnU53TDR",
+                    "displayShortName": "Bacillus Calmette-Guérin (BCG) Inventory Issued",
+                    "access": {
+                        "manage": true,
+                        "externalize": false,
+                        "write": true,
+                        "read": true,
+                        "update": true,
+                        "delete": true
+                    },
+                    "favorite": false,
+                    "displayFormName": "RI2_Bacillus Calmette-Guérin (BCG) Inventory Issued",
+                    "id": "toqcHuyaz45.YqofnU53TDR",
+                    "attributeValues": []
+                },
+                {
+                    "name": "RI2_OPV Inventory Issued",
+                    "created": "2026-12-04T10:16:28.835",
+                    "lastUpdated": "2026-12-04T10:16:28.835",
+                    "translations": [],
+                    "favorites": [],
+                    "sharing": {
+                        "external": false,
+                        "users": {},
+                        "userGroups": {}
+                    },
+                    "shortName": "OPV Inventory Issued",
+                    "dimensionItemType": "DATA_ELEMENT_OPERAND",
+                    "legendSets": [],
+                    "aggregationType": "SUM",
+                    "dataElement": {
+                        "id": "OuD4J0IeSvn"
+                    },
+                    "categoryOptionCombo": {
+                        "id": "YqofnU53TDR"
+                    },
+                    "displayName": "RI2_OPV Inventory Issued",
+                    "dimensionItem": "OuD4J0IeSvn.YqofnU53TDR",
+                    "displayShortName": "OPV Inventory Issued",
+                    "access": {
+                        "manage": true,
+                        "externalize": false,
+                        "write": true,
+                        "read": true,
+                        "update": true,
+                        "delete": true
+                    },
+                    "favorite": false,
+                    "displayFormName": "RI2_OPV Inventory Issued",
+                    "id": "OuD4J0IeSvn.YqofnU53TDR",
+                    "attributeValues": []
+                },
+                {
+                    "name": "RI2_Rotavirus Inventory Issued",
+                    "created": "2026-12-04T10:16:28.835",
+                    "lastUpdated": "2026-12-04T10:16:28.835",
+                    "translations": [],
+                    "favorites": [],
+                    "sharing": {
+                        "external": false,
+                        "users": {},
+                        "userGroups": {}
+                    },
+                    "shortName": "Rotavirus Inventory Issued",
+                    "dimensionItemType": "DATA_ELEMENT_OPERAND",
+                    "legendSets": [],
+                    "aggregationType": "SUM",
+                    "dataElement": {
+                        "id": "W0XnhMv3wTc"
+                    },
+                    "categoryOptionCombo": {
+                        "id": "YqofnU53TDR"
+                    },
+                    "displayName": "RI2_Rotavirus Inventory Issued",
+                    "dimensionItem": "W0XnhMv3wTc.YqofnU53TDR",
+                    "displayShortName": "Rotavirus Inventory Issued",
+                    "access": {
+                        "manage": true,
+                        "externalize": false,
+                        "write": true,
+                        "read": true,
+                        "update": true,
+                        "delete": true
+                    },
+                    "favorite": false,
+                    "displayFormName": "RI2_Rotavirus Inventory Issued",
+                    "id": "W0XnhMv3wTc.YqofnU53TDR",
+                    "attributeValues": []
+                },
+                {
+                    "name": "RI2_Pentavalent Inventory Issued",
+                    "created": "2026-12-04T10:16:28.835",
+                    "lastUpdated": "2026-12-04T10:16:28.835",
+                    "translations": [],
+                    "favorites": [],
+                    "sharing": {
+                        "external": false,
+                        "users": {},
+                        "userGroups": {}
+                    },
+                    "shortName": "Pentavalent Inventory Issued",
+                    "dimensionItemType": "DATA_ELEMENT_OPERAND",
+                    "legendSets": [],
+                    "aggregationType": "SUM",
+                    "dataElement": {
+                        "id": "rwU8QAWxoTv"
+                    },
+                    "categoryOptionCombo": {
+                        "id": "YqofnU53TDR"
+                    },
+                    "displayName": "RI2_Pentavalent Inventory Issued",
+                    "dimensionItem": "rwU8QAWxoTv.YqofnU53TDR",
+                    "displayShortName": "Pentavalent Inventory Issued",
+                    "access": {
+                        "manage": true,
+                        "externalize": false,
+                        "write": true,
+                        "read": true,
+                        "update": true,
+                        "delete": true
+                    },
+                    "favorite": false,
+                    "displayFormName": "RI2_Pentavalent Inventory Issued",
+                    "id": "rwU8QAWxoTv.YqofnU53TDR",
+                    "attributeValues": []
+                },
+                {
+                    "name": "RI2_Measles/Rubella Inventory Issued",
+                    "created": "2026-12-04T10:16:28.835",
+                    "lastUpdated": "2026-12-04T10:16:28.835",
+                    "translations": [],
+                    "favorites": [],
+                    "sharing": {
+                        "external": false,
+                        "users": {},
+                        "userGroups": {}
+                    },
+                    "shortName": "Measles/Rubella Inventory Issued",
+                    "dimensionItemType": "DATA_ELEMENT_OPERAND",
+                    "legendSets": [],
+                    "aggregationType": "SUM",
+                    "dataElement": {
+                        "id": "pVeUi7Qy0o5"
+                    },
+                    "categoryOptionCombo": {
+                        "id": "YqofnU53TDR"
+                    },
+                    "displayName": "RI2_Measles/Rubella Inventory Issued",
+                    "dimensionItem": "pVeUi7Qy0o5.YqofnU53TDR",
+                    "displayShortName": "Measles/Rubella Inventory Issued",
+                    "access": {
+                        "manage": true,
+                        "externalize": false,
+                        "write": true,
+                        "read": true,
+                        "update": true,
+                        "delete": true
+                    },
+                    "favorite": false,
+                    "displayFormName": "RI2_Measles/Rubella Inventory Issued",
+                    "id": "pVeUi7Qy0o5.YqofnU53TDR",
+                    "attributeValues": []
+                },
+                {
+                    "name": "RI2_Rotavirus Inventory Returned/Remaining",
+                    "created": "2026-12-04T10:16:28.835",
+                    "lastUpdated": "2026-12-04T10:16:28.835",
+                    "translations": [],
+                    "favorites": [],
+                    "sharing": {
+                        "external": false,
+                        "users": {},
+                        "userGroups": {}
+                    },
+                    "shortName": "Rotavirus Inventory Returned/Remaining",
+                    "dimensionItemType": "DATA_ELEMENT_OPERAND",
+                    "legendSets": [],
+                    "aggregationType": "SUM",
+                    "dataElement": {
+                        "id": "W0XnhMv3wTc"
+                    },
+                    "categoryOptionCombo": {
+                        "id": "vgNptm2GXdG"
+                    },
+                    "displayName": "RI2_Rotavirus Inventory Returned/Remaining",
+                    "dimensionItem": "W0XnhMv3wTc.vgNptm2GXdG",
+                    "displayShortName": "Rotavirus Inventory Returned/Remaining",
+                    "access": {
+                        "manage": true,
+                        "externalize": false,
+                        "write": true,
+                        "read": true,
+                        "update": true,
+                        "delete": true
+                    },
+                    "favorite": false,
+                    "displayFormName": "RI2_Rotavirus Inventory Returned/Remaining",
+                    "id": "W0XnhMv3wTc.vgNptm2GXdG",
+                    "attributeValues": []
+                },
+                {
+                    "name": "RI2_OPV Inventory Returned/Remaining",
+                    "created": "2026-12-04T10:16:28.835",
+                    "lastUpdated": "2026-12-04T10:16:28.835",
+                    "translations": [],
+                    "favorites": [],
+                    "sharing": {
+                        "external": false,
+                        "users": {},
+                        "userGroups": {}
+                    },
+                    "shortName": "OPV Inventory Returned/Remaining",
+                    "dimensionItemType": "DATA_ELEMENT_OPERAND",
+                    "legendSets": [],
+                    "aggregationType": "SUM",
+                    "dataElement": {
+                        "id": "OuD4J0IeSvn"
+                    },
+                    "categoryOptionCombo": {
+                        "id": "vgNptm2GXdG"
+                    },
+                    "displayName": "RI2_OPV Inventory Returned/Remaining",
+                    "dimensionItem": "OuD4J0IeSvn.vgNptm2GXdG",
+                    "displayShortName": "OPV Inventory Returned/Remaining",
+                    "access": {
+                        "manage": true,
+                        "externalize": false,
+                        "write": true,
+                        "read": true,
+                        "update": true,
+                        "delete": true
+                    },
+                    "favorite": false,
+                    "displayFormName": "RI2_OPV Inventory Returned/Remaining",
+                    "id": "OuD4J0IeSvn.vgNptm2GXdG",
+                    "attributeValues": []
+                },
+                {
+                    "name": "RI2_Td (tetanus+diptheria) Inventory Returned/Remaining",
+                    "created": "2026-12-04T10:16:28.835",
+                    "lastUpdated": "2026-12-04T10:16:28.835",
+                    "translations": [],
+                    "favorites": [],
+                    "sharing": {
+                        "external": false,
+                        "users": {},
+                        "userGroups": {}
+                    },
+                    "shortName": "Td (tetanus+diptheria) Inventory Returned/Remaining",
+                    "dimensionItemType": "DATA_ELEMENT_OPERAND",
+                    "legendSets": [],
+                    "aggregationType": "SUM",
+                    "dataElement": {
+                        "id": "EZ3CFfBUFMS"
+                    },
+                    "categoryOptionCombo": {
+                        "id": "vgNptm2GXdG"
+                    },
+                    "displayName": "RI2_Td (tetanus+diptheria) Inventory Returned/Remaining",
+                    "dimensionItem": "EZ3CFfBUFMS.vgNptm2GXdG",
+                    "displayShortName": "Td (tetanus+diptheria) Inventory Returned/Remaining",
+                    "access": {
+                        "manage": true,
+                        "externalize": false,
+                        "write": true,
+                        "read": true,
+                        "update": true,
+                        "delete": true
+                    },
+                    "favorite": false,
+                    "displayFormName": "RI2_Td (tetanus+diptheria) Inventory Returned/Remaining",
+                    "id": "EZ3CFfBUFMS.vgNptm2GXdG",
+                    "attributeValues": []
+                },
+                {
+                    "name": "RI2_PCV Inventory Returned/Remaining",
+                    "created": "2026-12-04T10:16:28.835",
+                    "lastUpdated": "2026-12-04T10:16:28.835",
+                    "translations": [],
+                    "favorites": [],
+                    "sharing": {
+                        "external": false,
+                        "users": {},
+                        "userGroups": {}
+                    },
+                    "shortName": "PCV Inventory Returned/Remaining",
+                    "dimensionItemType": "DATA_ELEMENT_OPERAND",
+                    "legendSets": [],
+                    "aggregationType": "SUM",
+                    "dataElement": {
+                        "id": "GhnAXM6c7ky"
+                    },
+                    "categoryOptionCombo": {
+                        "id": "vgNptm2GXdG"
+                    },
+                    "displayName": "RI2_PCV Inventory Returned/Remaining",
+                    "dimensionItem": "GhnAXM6c7ky.vgNptm2GXdG",
+                    "displayShortName": "PCV Inventory Returned/Remaining",
+                    "access": {
+                        "manage": true,
+                        "externalize": false,
+                        "write": true,
+                        "read": true,
+                        "update": true,
+                        "delete": true
+                    },
+                    "favorite": false,
+                    "displayFormName": "RI2_PCV Inventory Returned/Remaining",
+                    "id": "GhnAXM6c7ky.vgNptm2GXdG",
+                    "attributeValues": []
+                },
+                {
+                    "name": "RI2_Pentavalent Inventory Returned/Remaining",
+                    "created": "2026-12-04T10:16:28.835",
+                    "lastUpdated": "2026-12-04T10:16:28.835",
+                    "translations": [],
+                    "favorites": [],
+                    "sharing": {
+                        "external": false,
+                        "users": {},
+                        "userGroups": {}
+                    },
+                    "shortName": "Pentavalent Inventory Returned/Remaining",
+                    "dimensionItemType": "DATA_ELEMENT_OPERAND",
+                    "legendSets": [],
+                    "aggregationType": "SUM",
+                    "dataElement": {
+                        "id": "rwU8QAWxoTv"
+                    },
+                    "categoryOptionCombo": {
+                        "id": "vgNptm2GXdG"
+                    },
+                    "displayName": "RI2_Pentavalent Inventory Returned/Remaining",
+                    "dimensionItem": "rwU8QAWxoTv.vgNptm2GXdG",
+                    "displayShortName": "Pentavalent Inventory Returned/Remaining",
+                    "access": {
+                        "manage": true,
+                        "externalize": false,
+                        "write": true,
+                        "read": true,
+                        "update": true,
+                        "delete": true
+                    },
+                    "favorite": false,
+                    "displayFormName": "RI2_Pentavalent Inventory Returned/Remaining",
+                    "id": "rwU8QAWxoTv.vgNptm2GXdG",
+                    "attributeValues": []
+                },
+                {
+                    "name": "RI2_Td (tetanus+diptheria) Inventory Issued",
+                    "created": "2026-12-04T10:16:28.835",
+                    "lastUpdated": "2026-12-04T10:16:28.835",
+                    "translations": [],
+                    "favorites": [],
+                    "sharing": {
+                        "external": false,
+                        "users": {},
+                        "userGroups": {}
+                    },
+                    "shortName": "Td (tetanus+diptheria) Inventory Issued",
+                    "dimensionItemType": "DATA_ELEMENT_OPERAND",
+                    "legendSets": [],
+                    "aggregationType": "SUM",
+                    "dataElement": {
+                        "id": "EZ3CFfBUFMS"
+                    },
+                    "categoryOptionCombo": {
+                        "id": "YqofnU53TDR"
+                    },
+                    "displayName": "RI2_Td (tetanus+diptheria) Inventory Issued",
+                    "dimensionItem": "EZ3CFfBUFMS.YqofnU53TDR",
+                    "displayShortName": "Td (tetanus+diptheria) Inventory Issued",
+                    "access": {
+                        "manage": true,
+                        "externalize": false,
+                        "write": true,
+                        "read": true,
+                        "update": true,
+                        "delete": true
+                    },
+                    "favorite": false,
+                    "displayFormName": "RI2_Td (tetanus+diptheria) Inventory Issued",
+                    "id": "EZ3CFfBUFMS.YqofnU53TDR",
+                    "attributeValues": []
+                },
+                {
+                    "name": "RI2_PCV Inventory Issued",
+                    "created": "2026-12-04T10:16:28.835",
+                    "lastUpdated": "2026-12-04T10:16:28.835",
+                    "translations": [],
+                    "favorites": [],
+                    "sharing": {
+                        "external": false,
+                        "users": {},
+                        "userGroups": {}
+                    },
+                    "shortName": "PCV Inventory Issued",
+                    "dimensionItemType": "DATA_ELEMENT_OPERAND",
+                    "legendSets": [],
+                    "aggregationType": "SUM",
+                    "dataElement": {
+                        "id": "GhnAXM6c7ky"
+                    },
+                    "categoryOptionCombo": {
+                        "id": "YqofnU53TDR"
+                    },
+                    "displayName": "RI2_PCV Inventory Issued",
+                    "dimensionItem": "GhnAXM6c7ky.YqofnU53TDR",
+                    "displayShortName": "PCV Inventory Issued",
+                    "access": {
+                        "manage": true,
+                        "externalize": false,
+                        "write": true,
+                        "read": true,
+                        "update": true,
+                        "delete": true
+                    },
+                    "favorite": false,
+                    "displayFormName": "RI2_PCV Inventory Issued",
+                    "id": "GhnAXM6c7ky.YqofnU53TDR",
+                    "attributeValues": []
+                },
+                {
+                    "name": "RI2_Bacillus Calmette-Guérin (BCG) Inventory Returned/Remaining",
+                    "created": "2026-12-04T10:16:28.835",
+                    "lastUpdated": "2026-12-04T10:16:28.835",
+                    "translations": [],
+                    "favorites": [],
+                    "sharing": {
+                        "external": false,
+                        "users": {},
+                        "userGroups": {}
+                    },
+                    "shortName": "Bacillus Calmette-Guérin (BCG) Inventory Returned/Remaining",
+                    "dimensionItemType": "DATA_ELEMENT_OPERAND",
+                    "legendSets": [],
+                    "aggregationType": "SUM",
+                    "dataElement": {
+                        "id": "toqcHuyaz45"
+                    },
+                    "categoryOptionCombo": {
+                        "id": "vgNptm2GXdG"
+                    },
+                    "displayName": "RI2_Bacillus Calmette-Guérin (BCG) Inventory Returned/Remaining",
+                    "dimensionItem": "toqcHuyaz45.vgNptm2GXdG",
+                    "displayShortName": "Bacillus Calmette-Guérin (BCG) Inventory Returned/Remaining",
+                    "access": {
+                        "manage": true,
+                        "externalize": false,
+                        "write": true,
+                        "read": true,
+                        "update": true,
+                        "delete": true
+                    },
+                    "favorite": false,
+                    "displayFormName": "RI2_Bacillus Calmette-Guérin (BCG) Inventory Returned/Remaining",
+                    "id": "toqcHuyaz45.vgNptm2GXdG",
+                    "attributeValues": []
+                },
+                {
+                    "name": "RI2_IPV Inventory Returned/Remaining",
+                    "created": "2026-12-04T10:16:28.835",
+                    "lastUpdated": "2026-12-04T10:16:28.835",
+                    "translations": [],
+                    "favorites": [],
+                    "sharing": {
+                        "external": false,
+                        "users": {},
+                        "userGroups": {}
+                    },
+                    "shortName": "IPV Inventory Returned/Remaining",
+                    "dimensionItemType": "DATA_ELEMENT_OPERAND",
+                    "legendSets": [],
+                    "aggregationType": "SUM",
+                    "dataElement": {
+                        "id": "CqOqDOHGznY"
+                    },
+                    "categoryOptionCombo": {
+                        "id": "vgNptm2GXdG"
+                    },
+                    "displayName": "RI2_IPV Inventory Returned/Remaining",
+                    "dimensionItem": "CqOqDOHGznY.vgNptm2GXdG",
+                    "displayShortName": "IPV Inventory Returned/Remaining",
+                    "access": {
+                        "manage": true,
+                        "externalize": false,
+                        "write": true,
+                        "read": true,
+                        "update": true,
+                        "delete": true
+                    },
+                    "favorite": false,
+                    "displayFormName": "RI2_IPV Inventory Returned/Remaining",
+                    "id": "CqOqDOHGznY.vgNptm2GXdG",
+                    "attributeValues": []
+                },
+                {
+                    "name": "RI2_Measles/Rubella Inventory Returned/Remaining",
+                    "created": "2026-12-04T10:16:28.835",
+                    "lastUpdated": "2026-12-04T10:16:28.835",
+                    "translations": [],
+                    "favorites": [],
+                    "sharing": {
+                        "external": false,
+                        "users": {},
+                        "userGroups": {}
+                    },
+                    "shortName": "Measles/Rubella Inventory Returned/Remaining",
+                    "dimensionItemType": "DATA_ELEMENT_OPERAND",
+                    "legendSets": [],
+                    "aggregationType": "SUM",
+                    "dataElement": {
+                        "id": "pVeUi7Qy0o5"
+                    },
+                    "categoryOptionCombo": {
+                        "id": "vgNptm2GXdG"
+                    },
+                    "displayName": "RI2_Measles/Rubella Inventory Returned/Remaining",
+                    "dimensionItem": "pVeUi7Qy0o5.vgNptm2GXdG",
+                    "displayShortName": "Measles/Rubella Inventory Returned/Remaining",
+                    "access": {
+                        "manage": true,
+                        "externalize": false,
+                        "write": true,
+                        "read": true,
+                        "update": true,
+                        "delete": true
+                    },
+                    "favorite": false,
+                    "displayFormName": "RI2_Measles/Rubella Inventory Returned/Remaining",
+                    "id": "pVeUi7Qy0o5.vgNptm2GXdG",
+                    "attributeValues": []
+                },
+                {
+                    "name": "RI2_IPV Inventory Issued",
+                    "created": "2026-12-04T10:16:28.835",
+                    "lastUpdated": "2026-12-04T10:16:28.835",
+                    "translations": [],
+                    "favorites": [],
+                    "sharing": {
+                        "external": false,
+                        "users": {},
+                        "userGroups": {}
+                    },
+                    "shortName": "IPV Inventory Issued",
+                    "dimensionItemType": "DATA_ELEMENT_OPERAND",
+                    "legendSets": [],
+                    "aggregationType": "SUM",
+                    "dataElement": {
+                        "id": "CqOqDOHGznY"
+                    },
+                    "categoryOptionCombo": {
+                        "id": "YqofnU53TDR"
+                    },
+                    "displayName": "RI2_IPV Inventory Issued",
+                    "dimensionItem": "CqOqDOHGznY.YqofnU53TDR",
+                    "displayShortName": "IPV Inventory Issued",
+                    "access": {
+                        "manage": true,
+                        "externalize": false,
+                        "write": true,
+                        "read": true,
+                        "update": true,
+                        "delete": true
+                    },
+                    "favorite": false,
+                    "displayFormName": "RI2_IPV Inventory Issued",
+                    "id": "CqOqDOHGznY.YqofnU53TDR",
+                    "attributeValues": []
+                }
+            ],
+            "categoryCombo": {
+                "id": "wHSr9FZ0VV7"
+            },
+            "mobile": false,
+            "version": 39,
+            "expiryDays": 0.0,
+            "timelyDays": 15.0,
+            "notifyCompletingUser": false,
+            "openFuturePeriods": 1,
+            "openPeriodsAfterCoEndDate": 0,
+            "fieldCombinationRequired": false,
+            "validCompleteOnly": true,
+            "noValueRequiresComment": false,
+            "skipOffline": false,
+            "dataElementDecoration": false,
+            "renderAsTabs": false,
+            "renderHorizontally": false,
+            "compulsoryFieldsCompleteOnly": true,
+            "id": "D8b6NdpAPFv",
+            "attributeValues": [],
+            "organisationUnits": [
+                {
+                    "id": "u92mAysddAV"
+                },
+                {
+                    "id": "auF8ilBKl0b"
+                },
+                {
+                    "id": "JanlV0r05dm"
+                },
+                {
+                    "id": "rTZHz9BgZ3a"
+                },
+                {
+                    "id": "jTgeIRj3bpv"
+                },
+                {
+                    "id": "pNMahT0N8Dd"
+                },
+                {
+                    "id": "gVr6pidseMR"
+                },
+                {
+                    "id": "aWfEcT6JRJE"
+                },
+                {
+                    "id": "nDYPWrs6dam"
+                },
+                {
+                    "id": "BAVEEtaVjKo"
+                },
+                {
+                    "id": "Nmw8yXqiigV"
+                },
+                {
+                    "id": "JNuUWaEi7gc"
+                },
+                {
+                    "id": "YpBiiN6AAxt"
+                },
+                {
+                    "id": "nYGny0U4p9M"
+                },
+                {
+                    "id": "rDJIVvgXdav"
+                },
+                {
+                    "id": "qUl2zTozee3"
+                },
+                {
+                    "id": "zv2UMjt3W3R"
+                },
+                {
+                    "id": "vmQgqgf3Jyr"
+                },
+                {
+                    "id": "fFHTHIgCUbi"
+                },
+                {
+                    "id": "Hg79DVwmYEU"
+                },
+                {
+                    "id": "nHRTpDM9FvR"
+                },
+                {
+                    "id": "osoT5PiO6ah"
+                },
+                {
+                    "id": "fDLkdRTtspv"
+                },
+                {
+                    "id": "dSeKyQPt24Y"
+                },
+                {
+                    "id": "JjCWV4yaWvm"
+                },
+                {
+                    "id": "dhZnvogYVqT"
+                },
+                {
+                    "id": "TsT4D4o1RoQ"
+                },
+                {
+                    "id": "kZzu81bFCGf"
+                },
+                {
+                    "id": "OTEzkjyVsXy"
+                },
+                {
+                    "id": "mXo46AKDdFQ"
+                },
+                {
+                    "id": "ipoui88v7Jf"
+                },
+                {
+                    "id": "qvVYQl5uIFU"
+                },
+                {
+                    "id": "LZgEULbJ0QG"
+                },
+                {
+                    "id": "OosRKT54QxR"
+                },
+                {
+                    "id": "rLnajmzb7uC"
+                },
+                {
+                    "id": "wMeLiRVP4ek"
+                },
+                {
+                    "id": "wH5uj7cKX5E"
+                },
+                {
+                    "id": "TtL7QxGr0Gu"
+                },
+                {
+                    "id": "ONlmQRFlI2n"
+                },
+                {
+                    "id": "YEIn9oFBBbH"
+                },
+                {
+                    "id": "RZcp30FwcDm"
+                },
+                {
+                    "id": "JeAiEip3RQE"
+                },
+                {
+                    "id": "rkBemQQJ2Ye"
+                },
+                {
+                    "id": "bFKkPf15yUa"
+                },
+                {
+                    "id": "z6gbcjHsnJC"
+                },
+                {
+                    "id": "cRhF0xmDEUA"
+                },
+                {
+                    "id": "qdkdF3iMgJD"
+                },
+                {
+                    "id": "S33pQhvU168"
+                },
+                {
+                    "id": "EH5wBRoyR8q"
+                },
+                {
+                    "id": "BKOsaIq4fZ6"
+                },
+                {
+                    "id": "HlHBMcA0yMS"
+                },
+                {
+                    "id": "azt73wHCHSe"
+                },
+                {
+                    "id": "ahjYgtFliHI"
+                },
+                {
+                    "id": "iVGac12iOpz"
+                },
+                {
+                    "id": "mBo1UjbTh4C"
+                },
+                {
+                    "id": "mQHcHOy4OrO"
+                },
+                {
+                    "id": "qaifNR1cHub"
+                },
+                {
+                    "id": "apOZ1TQ4ima"
+                },
+                {
+                    "id": "Iv466cR0rOE"
+                },
+                {
+                    "id": "tCfdPFiF84S"
+                },
+                {
+                    "id": "EDE5PcBSSj3"
+                },
+                {
+                    "id": "jAcFo4o91HP"
+                },
+                {
+                    "id": "ACKtvIPKC8d"
+                },
+                {
+                    "id": "I2qId2azlYf"
+                },
+                {
+                    "id": "NdvQ14wrIY1"
+                },
+                {
+                    "id": "c3pRaD8HvGl"
+                },
+                {
+                    "id": "ymzufOkP4CM"
+                },
+                {
+                    "id": "rBXVzC6JVtk"
+                }
+            ]
+        }
+    ],
+    "dataElements": [
+        {
+            "code": "IPV Inventory",
+            "name": "RI2_IPV Inventory",
+            "created": "2025-10-17T05:53:09.195",
+            "lastUpdated": "2026-08-11T10:36:21.031",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "IPV Inventory",
+            "formName": "IPV Inventory",
+            "legendSets": [],
+            "aggregationType": "SUM",
+            "valueType": "NUMBER",
+            "domainType": "AGGREGATE",
+            "aggregationLevels": [],
+            "zeroIsSignificant": true,
+            "id": "CqOqDOHGznY",
+            "attributeValues": [],
+            "categoryCombo": {
+                "id": "ZM1Oz2k8inO"
+            }
+        },
+        {
+            "code": "OPV-v2",
+            "name": "RI2_OPV",
+            "created": "2026-06-12T13:51:24.084",
+            "lastUpdated": "2026-08-10T12:13:24.671",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "OPV ",
+            "formName": "OPV",
+            "legendSets": [],
+            "aggregationType": "SUM",
+            "valueType": "NUMBER",
+            "domainType": "AGGREGATE",
+            "aggregationLevels": [],
+            "zeroIsSignificant": true,
+            "id": "kqaoGw8lMNX",
+            "attributeValues": [],
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            }
+        },
+        {
+            "code": "PCV Inventory",
+            "name": "RI2_PCV Inventory",
+            "created": "2025-10-17T05:54:00.847",
+            "lastUpdated": "2026-08-11T10:39:24.876",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "PCV Inventory",
+            "formName": "PCV Inventory",
+            "legendSets": [],
+            "aggregationType": "SUM",
+            "valueType": "NUMBER",
+            "domainType": "AGGREGATE",
+            "aggregationLevels": [],
+            "zeroIsSignificant": true,
+            "id": "GhnAXM6c7ky",
+            "attributeValues": [],
+            "categoryCombo": {
+                "id": "ZM1Oz2k8inO"
+            }
+        },
+        {
+            "code": "Pentavalent Inventory",
+            "name": "RI2_Pentavalent Inventory",
+            "created": "2025-10-17T05:49:12.463",
+            "lastUpdated": "2026-08-11T10:40:30.939",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "Pentavalent Inventory",
+            "formName": "Pentavalent Inventory",
+            "legendSets": [],
+            "aggregationType": "SUM",
+            "valueType": "NUMBER",
+            "domainType": "AGGREGATE",
+            "aggregationLevels": [],
+            "zeroIsSignificant": true,
+            "id": "rwU8QAWxoTv",
+            "attributeValues": [],
+            "categoryCombo": {
+                "id": "ZM1Oz2k8inO"
+            }
+        },
+        {
+            "code": "Pentavalent-v2",
+            "name": "RI2_Pentavalent",
+            "created": "2026-06-12T13:52:45.457",
+            "lastUpdated": "2026-08-10T12:15:08.988",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "Pentavalent ",
+            "formName": "Pentavalent",
+            "legendSets": [],
+            "aggregationType": "SUM",
+            "valueType": "NUMBER",
+            "domainType": "AGGREGATE",
+            "aggregationLevels": [],
+            "zeroIsSignificant": true,
+            "id": "I4tn1B0EpY7",
+            "attributeValues": [],
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            }
+        },
+        {
+            "code": "Measles/Rubella Inventory",
+            "name": "RI2_Measles/Rubella Inventory",
+            "created": "2025-10-17T05:53:34.826",
+            "lastUpdated": "2026-08-11T10:37:04.102",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "Measles/Rubella Inventory",
+            "formName": "Measles/Rubella Inventory",
+            "legendSets": [],
+            "aggregationType": "SUM",
+            "valueType": "NUMBER",
+            "domainType": "AGGREGATE",
+            "aggregationLevels": [],
+            "zeroIsSignificant": true,
+            "id": "pVeUi7Qy0o5",
+            "attributeValues": [],
+            "categoryCombo": {
+                "id": "ZM1Oz2k8inO"
+            }
+        },
+        {
+            "code": "MR-v2",
+            "name": "RI2_Measles/Rubella (MR)",
+            "created": "2026-06-12T13:54:31.589",
+            "lastUpdated": "2026-08-10T12:12:26.003",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "Measles/Rubella (MR) ",
+            "formName": "MRI",
+            "legendSets": [],
+            "aggregationType": "SUM",
+            "valueType": "NUMBER",
+            "domainType": "AGGREGATE",
+            "aggregationLevels": [],
+            "zeroIsSignificant": true,
+            "id": "jKMk0zR0V5f",
+            "attributeValues": [],
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            }
+        },
+        {
+            "code": "Rotavirus-v2",
+            "name": "RI2_Rotavirus",
+            "created": "2026-06-12T13:53:52.644",
+            "lastUpdated": "2026-08-10T12:15:51.592",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "Rotavirus ",
+            "formName": "Rota",
+            "legendSets": [],
+            "aggregationType": "SUM",
+            "valueType": "NUMBER",
+            "domainType": "AGGREGATE",
+            "aggregationLevels": [],
+            "zeroIsSignificant": true,
+            "id": "jmrkvipyuKe",
+            "attributeValues": [],
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            }
+        },
+        {
+            "code": "Rotavirus Inventory",
+            "name": "RI2_Rotavirus Inventory",
+            "created": "2025-10-17T05:54:25.352",
+            "lastUpdated": "2026-08-11T10:40:55.338",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "Rotavirus Inventory",
+            "formName": "Rotavirus Inventory",
+            "legendSets": [],
+            "aggregationType": "SUM",
+            "valueType": "NUMBER",
+            "domainType": "AGGREGATE",
+            "aggregationLevels": [],
+            "zeroIsSignificant": true,
+            "id": "W0XnhMv3wTc",
+            "attributeValues": [],
+            "categoryCombo": {
+                "id": "ZM1Oz2k8inO"
+            }
+        },
+        {
+            "name": "RI2_Missed opportunities for vaccination",
+            "created": "2026-06-12T12:37:21.274",
+            "lastUpdated": "2026-08-10T12:13:00.720",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "Missed opportunities for vaccination",
+            "formName": "Missed opportunities for vaccination",
+            "legendSets": [],
+            "aggregationType": "SUM",
+            "valueType": "NUMBER",
+            "domainType": "AGGREGATE",
+            "aggregationLevels": [],
+            "zeroIsSignificant": true,
+            "id": "rJ8fKQzh4mE",
+            "attributeValues": [],
+            "categoryCombo": {
+                "id": "Vhg6Jhh0v9Q"
+            }
+        },
+        {
+            "code": "OPV Inventory",
+            "name": "RI2_OPV Inventory",
+            "created": "2025-10-17T05:50:05.232",
+            "lastUpdated": "2026-08-11T10:39:06.764",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "OPV Inventory",
+            "formName": "OPV Inventory",
+            "legendSets": [],
+            "aggregationType": "SUM",
+            "valueType": "NUMBER",
+            "domainType": "AGGREGATE",
+            "aggregationLevels": [],
+            "zeroIsSignificant": true,
+            "id": "OuD4J0IeSvn",
+            "attributeValues": [],
+            "categoryCombo": {
+                "id": "ZM1Oz2k8inO"
+            }
+        },
+        {
+            "code": "IPV-v2",
+            "name": "RI2_IPV",
+            "created": "2026-06-12T13:51:59.830",
+            "lastUpdated": "2026-08-10T12:11:53.765",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "IPV ",
+            "formName": "IPV",
+            "legendSets": [],
+            "aggregationType": "SUM",
+            "valueType": "NUMBER",
+            "domainType": "AGGREGATE",
+            "aggregationLevels": [],
+            "zeroIsSignificant": true,
+            "id": "EBfASP4Qie2",
+            "attributeValues": [],
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            }
+        },
+        {
+            "code": "BCGv2",
+            "name": "RI2_Bacillus Calmette-Guérin (BCG)",
+            "created": "2026-06-12T13:50:29.237",
+            "lastUpdated": "2026-08-10T12:11:01.759",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "Bacillus Calmette-Guérin (BCG)  ",
+            "formName": "BCG",
+            "legendSets": [],
+            "aggregationType": "SUM",
+            "valueType": "NUMBER",
+            "domainType": "AGGREGATE",
+            "aggregationLevels": [],
+            "zeroIsSignificant": true,
+            "id": "lmjlXdESFpK",
+            "attributeValues": [],
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            }
+        },
+        {
+            "name": "STS_RI_Unique_Number _of Forms v2",
+            "created": "2026-08-07T12:00:21.742",
+            "lastUpdated": "2026-11-24T13:21:58.455",
+            "translations": [],
+            "createdBy": {
+                "id": "Y7huV2zeyKT",
+                "code": null,
+                "name": "HISP Script",
+                "displayName": "HISP Script",
+                "username": "scriptrunner"
+            },
+            "lastUpdatedBy": {
+                "id": "Y7huV2zeyKT",
+                "code": null,
+                "name": "HISP Script",
+                "displayName": "HISP Script",
+                "username": "scriptrunner"
+            },
+            "sharing": {
+                "owner": "Y7huV2zeyKT",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "RI STS forms (unique)",
+            "formName": "Unique Number of Forms",
+            "legendSets": [],
+            "aggregationType": "SUM",
+            "valueType": "NUMBER",
+            "domainType": "AGGREGATE",
+            "aggregationLevels": [],
+            "zeroIsSignificant": true,
+            "id": "yevBm3aRq19",
+            "attributeValues": [],
+            "categoryCombo": {
+                "id": "bjDvmb4bfuf"
+            }
+        },
+        {
+            "code": "PCV-v2",
+            "name": "RI2_PCV",
+            "created": "2026-06-12T13:53:19.848",
+            "lastUpdated": "2026-08-10T12:14:28.446",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "PCV ",
+            "formName": "PCV",
+            "legendSets": [],
+            "aggregationType": "SUM",
+            "valueType": "NUMBER",
+            "domainType": "AGGREGATE",
+            "aggregationLevels": [],
+            "zeroIsSignificant": true,
+            "id": "YCDtYbxcbyZ",
+            "attributeValues": [],
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            }
+        },
+        {
+            "code": "BCG Inventory",
+            "name": "RI2_Bacillus Calmette-Guérin (BCG) Inventory",
+            "created": "2025-10-17T05:48:44.117",
+            "lastUpdated": "2026-08-11T10:35:05.208",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "Bacillus Calmette-Guérin (BCG) Inventory",
+            "formName": "Bacillus Calmette-Guérin (BCG) Inventory",
+            "legendSets": [],
+            "aggregationType": "SUM",
+            "valueType": "NUMBER",
+            "domainType": "AGGREGATE",
+            "aggregationLevels": [],
+            "zeroIsSignificant": true,
+            "id": "toqcHuyaz45",
+            "attributeValues": [],
+            "categoryCombo": {
+                "id": "ZM1Oz2k8inO"
+            }
+        },
+        {
+            "code": "Td Inventory",
+            "name": "RI2_Td (tetanus+diptheria) Inventory",
+            "created": "2025-10-17T05:54:56.060",
+            "lastUpdated": "2026-08-11T10:41:30.331",
+            "translations": [],
+            "createdBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "OWpyWSN8pWZ",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "Td (tetanus+diptheria) Inventory",
+            "formName": "Td (tetanus+diptheria) Inventory",
+            "legendSets": [],
+            "aggregationType": "SUM",
+            "valueType": "NUMBER",
+            "domainType": "AGGREGATE",
+            "aggregationLevels": [],
+            "zeroIsSignificant": true,
+            "id": "EZ3CFfBUFMS",
+            "attributeValues": [],
+            "categoryCombo": {
+                "id": "ZM1Oz2k8inO"
+            }
+        },
+        {
+            "code": "Children vaccinated",
+            "name": "RI2_Children vaccinated",
+            "created": "2025-08-20T10:22:56.107",
+            "lastUpdated": "2026-08-11T10:35:34.555",
+            "translations": [],
+            "createdBy": {
+                "id": "M5zQapPyTZI",
+                "code": "admin",
+                "name": "admin admin",
+                "displayName": "admin admin",
+                "username": "admin"
+            },
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "sharing": {
+                "owner": "M5zQapPyTZI",
+                "external": false,
+                "users": {},
+                "userGroups": {},
+                "public": "rw------"
+            },
+            "shortName": "Children vaccinated",
+            "formName": "Children vaccinated",
+            "legendSets": [],
+            "aggregationType": "SUM",
+            "valueType": "NUMBER",
+            "domainType": "AGGREGATE",
+            "aggregationLevels": [],
+            "zeroIsSignificant": true,
+            "id": "K4LB3bxabvR",
+            "attributeValues": [],
+            "categoryCombo": {
+                "id": "klbMUhCPGB2"
+            }
+        }
+    ],
+    "categoryOptionCombos": [
+        {
+            "name": "Vaccine stockouts",
+            "created": "2026-06-12T12:38:22.801",
+            "lastUpdated": "2026-06-12T12:38:22.801",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "Vhg6Jhh0v9Q"
+            },
+            "categoryOptions": [
+                {
+                    "id": "N6heFnH01ij"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "zuqOib5ufrw",
+            "attributeValues": []
+        },
+        {
+            "name": "Issued",
+            "created": "2025-10-24T09:53:33.022",
+            "lastUpdated": "2026-08-11T10:24:06.599",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "categoryCombo": {
+                "id": "ZM1Oz2k8inO"
+            },
+            "categoryOptions": [
+                {
+                    "id": "hK3G2jNhEPA"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "YqofnU53TDR",
+            "attributeValues": []
+        },
+        {
+            "name": "Unwell child",
+            "created": "2026-06-12T12:38:22.803",
+            "lastUpdated": "2026-06-12T12:38:22.803",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "Vhg6Jhh0v9Q"
+            },
+            "categoryOptions": [
+                {
+                    "id": "JIPAfJSMa36"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "ktVthTgd1WX",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 1, 6-11 months, Male",
+            "created": "2026-07-01T15:42:24.828",
+            "lastUpdated": "2026-07-01T15:42:24.828",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "a0KEL5syQmE"
+                },
+                {
+                    "id": "siRzrZEclts"
+                },
+                {
+                    "id": "fOjBwoaYF89"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "gzG6um4LCzk",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 2, 0-5 months, Female",
+            "created": "2026-07-01T15:42:24.830",
+            "lastUpdated": "2026-07-01T15:42:24.830",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "qdcRGqDacNP"
+                },
+                {
+                    "id": "pw7jGvp3X1R"
+                },
+                {
+                    "id": "GpkWGXCGRkR"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "OevoZIbHdgz",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 2, 24-59 months, Male",
+            "created": "2026-07-01T15:42:24.832",
+            "lastUpdated": "2026-07-01T15:42:24.832",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "TfFLSJkEYH5"
+                },
+                {
+                    "id": "a0KEL5syQmE"
+                },
+                {
+                    "id": "GpkWGXCGRkR"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "fjSHKUTcsGK",
+            "attributeValues": []
+        },
+        {
+            "name": "Female, 12-23 months",
+            "created": "2025-10-24T09:49:10.193",
+            "lastUpdated": "2026-08-11T10:24:06.599",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "categoryCombo": {
+                "id": "klbMUhCPGB2"
+            },
+            "categoryOptions": [
+                {
+                    "id": "pw4hsVEuHz9"
+                },
+                {
+                    "id": "pw7jGvp3X1R"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "no5nHlb4UZY",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 1, 12-23 months, Female",
+            "created": "2026-07-01T15:42:24.833",
+            "lastUpdated": "2026-07-01T15:42:24.833",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "pw4hsVEuHz9"
+                },
+                {
+                    "id": "pw7jGvp3X1R"
+                },
+                {
+                    "id": "siRzrZEclts"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "XpY5UK3kei8",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 2, 6-11 months, Male",
+            "created": "2026-07-01T15:42:24.836",
+            "lastUpdated": "2026-07-01T15:42:24.836",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "a0KEL5syQmE"
+                },
+                {
+                    "id": "GpkWGXCGRkR"
+                },
+                {
+                    "id": "fOjBwoaYF89"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "RBh8aYFkF6x",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 1, 24-59 months, Male",
+            "created": "2026-07-01T15:42:24.837",
+            "lastUpdated": "2026-07-01T15:42:24.837",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "TfFLSJkEYH5"
+                },
+                {
+                    "id": "a0KEL5syQmE"
+                },
+                {
+                    "id": "siRzrZEclts"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "HE2t8jZgJyF",
+            "attributeValues": []
+        },
+        {
+            "name": "Returned/Remaining",
+            "created": "2025-10-24T09:53:33.023",
+            "lastUpdated": "2026-08-11T10:24:06.599",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "categoryCombo": {
+                "id": "ZM1Oz2k8inO"
+            },
+            "categoryOptions": [
+                {
+                    "id": "KmP0qks9xfn"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "vgNptm2GXdG",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 2, 12-23 months, Female",
+            "created": "2026-07-01T15:42:24.840",
+            "lastUpdated": "2026-07-01T15:42:24.840",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "pw4hsVEuHz9"
+                },
+                {
+                    "id": "pw7jGvp3X1R"
+                },
+                {
+                    "id": "GpkWGXCGRkR"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "ZSaZ4KF8W7z",
+            "attributeValues": []
+        },
+        {
+            "name": "Outreach/Mobile",
+            "created": "2025-10-23T14:26:11.455",
+            "lastUpdated": "2026-08-11T10:24:06.599",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "categoryCombo": {
+                "id": "wHSr9FZ0VV7"
+            },
+            "categoryOptions": [
+                {
+                    "id": "MIx4lop0g6t"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "W02xtqFXCTW",
+            "attributeValues": []
+        },
+        {
+            "name": "Male, 12-23 months",
+            "created": "2025-10-24T09:49:10.192",
+            "lastUpdated": "2026-08-11T10:24:06.599",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "categoryCombo": {
+                "id": "klbMUhCPGB2"
+            },
+            "categoryOptions": [
+                {
+                    "id": "pw4hsVEuHz9"
+                },
+                {
+                    "id": "a0KEL5syQmE"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "UZMfVOHm7TG",
+            "attributeValues": []
+        },
+        {
+            "name": "Female, 24-59 months",
+            "created": "2025-10-24T09:49:10.195",
+            "lastUpdated": "2026-08-11T10:24:06.599",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "categoryCombo": {
+                "id": "klbMUhCPGB2"
+            },
+            "categoryOptions": [
+                {
+                    "id": "TfFLSJkEYH5"
+                },
+                {
+                    "id": "pw7jGvp3X1R"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "rvl05UWuiih",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 0, 6-11 months, Male",
+            "created": "2026-07-01T17:09:38.213",
+            "lastUpdated": "2026-07-01T17:09:38.213",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "a0KEL5syQmE"
+                },
+                {
+                    "id": "amq9RzBc84f"
+                },
+                {
+                    "id": "fOjBwoaYF89"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "Of9zjVxVrC4",
+            "attributeValues": []
+        },
+        {
+            "name": "Not filled",
+            "created": "2025-11-13T14:06:48.009",
+            "lastUpdated": "2026-08-11T10:24:06.599",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "categoryCombo": {
+                "id": "wHSr9FZ0VV7"
+            },
+            "categoryOptions": [
+                {
+                    "id": "yQJvr7OUigf"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "YH1rsq0AaX3",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 1, 6-11 months, Female",
+            "created": "2026-07-01T15:42:24.831",
+            "lastUpdated": "2026-07-01T15:42:24.831",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "pw7jGvp3X1R"
+                },
+                {
+                    "id": "siRzrZEclts"
+                },
+                {
+                    "id": "fOjBwoaYF89"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "VvkGouIixwt",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 0, 0-5 months, Male",
+            "created": "2026-07-01T17:09:38.214",
+            "lastUpdated": "2026-07-01T17:09:38.214",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "a0KEL5syQmE"
+                },
+                {
+                    "id": "qdcRGqDacNP"
+                },
+                {
+                    "id": "amq9RzBc84f"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "KQ7ZtJDoosJ",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 0, 12-23 months, Female",
+            "created": "2026-07-01T17:09:38.215",
+            "lastUpdated": "2026-07-01T17:09:38.215",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "pw4hsVEuHz9"
+                },
+                {
+                    "id": "pw7jGvp3X1R"
+                },
+                {
+                    "id": "amq9RzBc84f"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "tBxy6cudWFU",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 3, 0-5 months, Female",
+            "created": "2026-07-01T15:42:24.833",
+            "lastUpdated": "2026-07-01T15:42:24.833",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "qdcRGqDacNP"
+                },
+                {
+                    "id": "pw7jGvp3X1R"
+                },
+                {
+                    "id": "or5qtKPIG0q"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "iGQcXfA8sg0",
+            "attributeValues": []
+        },
+        {
+            "name": "Male, 0-11 months default or 6-11 months (zero-dose)",
+            "created": "2025-10-24T09:49:10.189",
+            "lastUpdated": "2026-08-11T10:24:06.599",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "categoryCombo": {
+                "id": "klbMUhCPGB2"
+            },
+            "categoryOptions": [
+                {
+                    "id": "a0KEL5syQmE"
+                },
+                {
+                    "id": "tIkrUXGj4lA"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "QUkNMuyz5Qc",
+            "attributeValues": []
+        },
+        {
+            "name": "Need to open multi dose vial",
+            "created": "2026-06-12T12:38:22.802",
+            "lastUpdated": "2026-06-12T12:38:22.802",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "Vhg6Jhh0v9Q"
+            },
+            "categoryOptions": [
+                {
+                    "id": "RDOwOWNCbUc"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "o3dEdaWNdbo",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 0, 12-23 months, Male",
+            "created": "2026-07-01T17:09:38.215",
+            "lastUpdated": "2026-07-01T17:09:38.215",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "pw4hsVEuHz9"
+                },
+                {
+                    "id": "a0KEL5syQmE"
+                },
+                {
+                    "id": "amq9RzBc84f"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "oSLaUwP9tgQ",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 0, 0-5 months, Female",
+            "created": "2026-07-01T17:09:38.216",
+            "lastUpdated": "2026-07-01T17:09:38.216",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "qdcRGqDacNP"
+                },
+                {
+                    "id": "pw7jGvp3X1R"
+                },
+                {
+                    "id": "amq9RzBc84f"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "RzOzet4d0YB",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 0, 24-59 months, Female",
+            "created": "2026-07-01T17:09:38.216",
+            "lastUpdated": "2026-07-01T17:09:38.216",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "TfFLSJkEYH5"
+                },
+                {
+                    "id": "pw7jGvp3X1R"
+                },
+                {
+                    "id": "amq9RzBc84f"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "kv9gSjV9NSq",
+            "attributeValues": []
+        },
+        {
+            "name": "Male, 24-59 months",
+            "created": "2025-10-24T09:49:10.194",
+            "lastUpdated": "2026-08-11T10:24:06.600",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "categoryCombo": {
+                "id": "klbMUhCPGB2"
+            },
+            "categoryOptions": [
+                {
+                    "id": "TfFLSJkEYH5"
+                },
+                {
+                    "id": "a0KEL5syQmE"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "jLN5DG0d2U0",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 2, 6-11 months, Female",
+            "created": "2026-07-01T15:42:24.838",
+            "lastUpdated": "2026-07-01T15:42:24.838",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "pw7jGvp3X1R"
+                },
+                {
+                    "id": "GpkWGXCGRkR"
+                },
+                {
+                    "id": "fOjBwoaYF89"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "beLG27W45xv",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 3, 12-23 months, Male",
+            "created": "2026-07-01T15:42:24.839",
+            "lastUpdated": "2026-07-01T15:42:24.839",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "pw4hsVEuHz9"
+                },
+                {
+                    "id": "a0KEL5syQmE"
+                },
+                {
+                    "id": "or5qtKPIG0q"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "uZ4QQzppZ9X",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 3, 24-59 months, Female",
+            "created": "2026-07-01T15:42:24.839",
+            "lastUpdated": "2026-07-01T15:42:24.839",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "TfFLSJkEYH5"
+                },
+                {
+                    "id": "pw7jGvp3X1R"
+                },
+                {
+                    "id": "or5qtKPIG0q"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "Fm1hWbfzG2T",
+            "attributeValues": []
+        },
+        {
+            "code": "default",
+            "name": "default",
+            "created": "2025-07-11T16:13:06.633",
+            "lastUpdated": "2025-07-11T16:13:06.634",
+            "translations": [],
+            "categoryCombo": {
+                "id": "bjDvmb4bfuf"
+            },
+            "categoryOptions": [
+                {
+                    "id": "xYerKDKCefk"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "HllvX50cXC0",
+            "attributeValues": []
+        },
+        {
+            "name": "Fear of injection",
+            "created": "2026-06-12T12:38:22.800",
+            "lastUpdated": "2026-06-12T12:38:22.800",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "Vhg6Jhh0v9Q"
+            },
+            "categoryOptions": [
+                {
+                    "id": "z6zFg2fo9co"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "fTx7gbjOnhA",
+            "attributeValues": []
+        },
+        {
+            "name": "Health camp",
+            "created": "2026-06-24T10:39:14.529",
+            "lastUpdated": "2026-08-11T10:24:06.600",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "categoryCombo": {
+                "id": "wHSr9FZ0VV7"
+            },
+            "categoryOptions": [
+                {
+                    "id": "cislGM4JO6D"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "wVhYGAXEl7C",
+            "attributeValues": []
+        },
+        {
+            "name": "Long waiting times",
+            "created": "2026-06-12T12:38:22.802",
+            "lastUpdated": "2026-06-12T12:38:22.802",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "Vhg6Jhh0v9Q"
+            },
+            "categoryOptions": [
+                {
+                    "id": "JOqS0px033f"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "Q3HRYRKQwNt",
+            "attributeValues": []
+        },
+        {
+            "name": "Other",
+            "created": "2026-06-12T12:38:22.803",
+            "lastUpdated": "2026-06-12T12:38:22.803",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "Vhg6Jhh0v9Q"
+            },
+            "categoryOptions": [
+                {
+                    "id": "oDrrZrPPpcB"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "FDweGDw4PE1",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 3, 0-5 months, Male",
+            "created": "2026-07-01T15:42:24.832",
+            "lastUpdated": "2026-07-01T15:42:24.832",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "a0KEL5syQmE"
+                },
+                {
+                    "id": "qdcRGqDacNP"
+                },
+                {
+                    "id": "or5qtKPIG0q"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "BguOiA8Txf0",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 0, 6-11 months, Female",
+            "created": "2026-07-01T17:09:38.212",
+            "lastUpdated": "2026-07-01T17:09:38.212",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "pw7jGvp3X1R"
+                },
+                {
+                    "id": "amq9RzBc84f"
+                },
+                {
+                    "id": "fOjBwoaYF89"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "s3v39gpe0qQ",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 3, 6-11 months, Male",
+            "created": "2026-07-01T15:42:24.834",
+            "lastUpdated": "2026-07-01T15:42:24.834",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "a0KEL5syQmE"
+                },
+                {
+                    "id": "or5qtKPIG0q"
+                },
+                {
+                    "id": "fOjBwoaYF89"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "vVJM0ztRD0x",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 3, 12-23 months, Female",
+            "created": "2026-07-01T15:42:24.835",
+            "lastUpdated": "2026-07-01T15:42:24.835",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "pw4hsVEuHz9"
+                },
+                {
+                    "id": "pw7jGvp3X1R"
+                },
+                {
+                    "id": "or5qtKPIG0q"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "rDvIkiKsg99",
+            "attributeValues": []
+        },
+        {
+            "name": "Transit pt",
+            "created": "2025-10-23T14:26:11.456",
+            "lastUpdated": "2026-08-11T10:24:06.600",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "categoryCombo": {
+                "id": "wHSr9FZ0VV7"
+            },
+            "categoryOptions": [
+                {
+                    "id": "aBtQ8Spp9Oc"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "lFEXdSFwk7l",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 3, 24-59 months, Male",
+            "created": "2026-07-01T15:42:24.838",
+            "lastUpdated": "2026-07-01T15:42:24.838",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "TfFLSJkEYH5"
+                },
+                {
+                    "id": "a0KEL5syQmE"
+                },
+                {
+                    "id": "or5qtKPIG0q"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "XxkAx4GgTCl",
+            "attributeValues": []
+        },
+        {
+            "name": "Caregiver refusal",
+            "created": "2026-06-12T12:38:22.805",
+            "lastUpdated": "2026-06-12T12:38:22.805",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "Vhg6Jhh0v9Q"
+            },
+            "categoryOptions": [
+                {
+                    "id": "w16gA8cyi4H"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "Y7WmjqnoWmd",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 0, 24-59 months, Male",
+            "created": "2026-07-01T17:09:38.213",
+            "lastUpdated": "2026-07-01T17:09:38.213",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "TfFLSJkEYH5"
+                },
+                {
+                    "id": "a0KEL5syQmE"
+                },
+                {
+                    "id": "amq9RzBc84f"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "Iy2qJRWIY2E",
+            "attributeValues": []
+        },
+        {
+            "name": "Female, 0-11 months default or 6-11 months (zero-dose)",
+            "created": "2025-10-24T09:49:10.190",
+            "lastUpdated": "2026-08-11T10:24:06.600",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "categoryCombo": {
+                "id": "klbMUhCPGB2"
+            },
+            "categoryOptions": [
+                {
+                    "id": "pw7jGvp3X1R"
+                },
+                {
+                    "id": "tIkrUXGj4lA"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "IM4zxmpQ2jy",
+            "attributeValues": []
+        },
+        {
+            "name": "Unclear",
+            "created": "2025-10-23T14:26:11.458",
+            "lastUpdated": "2026-08-11T10:24:06.600",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "categoryCombo": {
+                "id": "wHSr9FZ0VV7"
+            },
+            "categoryOptions": [
+                {
+                    "id": "KIwK4jS7DsG"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "sDMBdXZMPsB",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 1, 24-59 months, Female",
+            "created": "2026-07-01T15:42:24.829",
+            "lastUpdated": "2026-07-01T15:42:24.829",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "TfFLSJkEYH5"
+                },
+                {
+                    "id": "pw7jGvp3X1R"
+                },
+                {
+                    "id": "siRzrZEclts"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "dPy1vhVwrgg",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 1, 12-23 months, Male",
+            "created": "2026-07-01T15:42:24.830",
+            "lastUpdated": "2026-07-01T15:42:24.830",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "pw4hsVEuHz9"
+                },
+                {
+                    "id": "a0KEL5syQmE"
+                },
+                {
+                    "id": "siRzrZEclts"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "YZgl6t0nMpT",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 1, 0-5 months, Male",
+            "created": "2026-07-01T15:42:24.831",
+            "lastUpdated": "2026-07-01T15:42:24.831",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "a0KEL5syQmE"
+                },
+                {
+                    "id": "qdcRGqDacNP"
+                },
+                {
+                    "id": "siRzrZEclts"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "z5dr6v7Sof3",
+            "attributeValues": []
+        },
+        {
+            "name": "Fear of adverse effect;",
+            "created": "2026-06-12T12:38:22.804",
+            "lastUpdated": "2026-06-12T12:38:22.804",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "Vhg6Jhh0v9Q"
+            },
+            "categoryOptions": [
+                {
+                    "id": "RCpJgPJsaVV"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "A0Sk2fnc2EP",
+            "attributeValues": []
+        },
+        {
+            "name": "Campaign",
+            "created": "2025-10-23T14:26:11.457",
+            "lastUpdated": "2026-08-11T10:24:06.600",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "categoryCombo": {
+                "id": "wHSr9FZ0VV7"
+            },
+            "categoryOptions": [
+                {
+                    "id": "SXBMCguRGdg"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "vIP9mHG4qvf",
+            "attributeValues": []
+        },
+        {
+            "name": "Fixed/Facility",
+            "created": "2025-10-23T14:26:11.454",
+            "lastUpdated": "2026-08-11T10:24:06.600",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "Y2izfdQ9Ady",
+                "code": null,
+                "name": "Godliving Mutagaywa",
+                "displayName": "Godliving Mutagaywa",
+                "username": "mutag001"
+            },
+            "categoryCombo": {
+                "id": "wHSr9FZ0VV7"
+            },
+            "categoryOptions": [
+                {
+                    "id": "SrLA4lul0j9"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "QW52jBXVOUb",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 3, 6-11 months, Female",
+            "created": "2026-07-01T15:42:24.834",
+            "lastUpdated": "2026-07-01T15:42:24.834",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "pw7jGvp3X1R"
+                },
+                {
+                    "id": "or5qtKPIG0q"
+                },
+                {
+                    "id": "fOjBwoaYF89"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "Vvt6yRPqKfk",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 2, 24-59 months, Female",
+            "created": "2026-07-01T15:42:24.835",
+            "lastUpdated": "2026-07-01T15:42:24.835",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "TfFLSJkEYH5"
+                },
+                {
+                    "id": "pw7jGvp3X1R"
+                },
+                {
+                    "id": "GpkWGXCGRkR"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "IJvuL5SfZae",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 1, 0-5 months, Female",
+            "created": "2026-07-01T15:42:24.835",
+            "lastUpdated": "2026-07-01T15:42:24.835",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "qdcRGqDacNP"
+                },
+                {
+                    "id": "pw7jGvp3X1R"
+                },
+                {
+                    "id": "siRzrZEclts"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "fXXdraBuvG0",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 2, 12-23 months, Male",
+            "created": "2026-07-01T15:42:24.836",
+            "lastUpdated": "2026-07-01T15:42:24.836",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "pw4hsVEuHz9"
+                },
+                {
+                    "id": "a0KEL5syQmE"
+                },
+                {
+                    "id": "GpkWGXCGRkR"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "YXkDXtYJ6V0",
+            "attributeValues": []
+        },
+        {
+            "name": "Dose 2, 0-5 months, Male",
+            "created": "2026-07-01T15:42:24.837",
+            "lastUpdated": "2026-07-01T15:42:24.837",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "categoryCombo": {
+                "id": "lFniNzrGZJi"
+            },
+            "categoryOptions": [
+                {
+                    "id": "a0KEL5syQmE"
+                },
+                {
+                    "id": "qdcRGqDacNP"
+                },
+                {
+                    "id": "GpkWGXCGRkR"
+                }
+            ],
+            "ignoreApproval": false,
+            "id": "hso5xkhau6f",
+            "attributeValues": []
+        }
+    ],
+    "sections": [
+        {
+            "name": "RI-H",
+            "created": "2026-06-24T10:14:51.172",
+            "lastUpdated": "2026-07-01T16:20:51.733",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "dataSet": {
+                "id": "D8b6NdpAPFv"
+            },
+            "dataElements": [
+                {
+                    "id": "toqcHuyaz45"
+                },
+                {
+                    "id": "OuD4J0IeSvn"
+                },
+                {
+                    "id": "CqOqDOHGznY"
+                },
+                {
+                    "id": "rwU8QAWxoTv"
+                },
+                {
+                    "id": "GhnAXM6c7ky"
+                },
+                {
+                    "id": "W0XnhMv3wTc"
+                },
+                {
+                    "id": "pVeUi7Qy0o5"
+                },
+                {
+                    "id": "EZ3CFfBUFMS"
+                }
+            ],
+            "indicators": [],
+            "greyedFields": [],
+            "sortOrder": 5,
+            "showRowTotals": false,
+            "showColumnTotals": false,
+            "disableDataElementAutoGroup": false,
+            "displayOptions": "{\"pivotMode\": \"n/a\", \"pivotedCategory\": null, \"afterSectionText\": \"\", \"beforeSectionText\": \"\"}",
+            "id": "s3RXYLx6gTq",
+            "attributeValues": []
+        },
+        {
+            "name": "RI-G",
+            "created": "2026-06-24T10:13:24.968",
+            "lastUpdated": "2026-07-01T16:19:59.969",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "dataSet": {
+                "id": "D8b6NdpAPFv"
+            },
+            "dataElements": [
+                {
+                    "id": "rJ8fKQzh4mE"
+                }
+            ],
+            "indicators": [],
+            "greyedFields": [],
+            "sortOrder": 4,
+            "showRowTotals": false,
+            "showColumnTotals": false,
+            "disableDataElementAutoGroup": false,
+            "displayOptions": "{\"pivotMode\": \"pivot\", \"pivotedCategory\": null, \"afterSectionText\": \"\", \"beforeSectionText\": \"\"}",
+            "id": "MqQmAwxQNyF",
+            "attributeValues": []
+        },
+        {
+            "name": "RI-B",
+            "created": "2026-06-24T10:10:44.054",
+            "lastUpdated": "2026-07-01T16:19:48.185",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "dataSet": {
+                "id": "D8b6NdpAPFv"
+            },
+            "dataElements": [
+                {
+                    "id": "K4LB3bxabvR"
+                }
+            ],
+            "indicators": [],
+            "greyedFields": [],
+            "sortOrder": 1,
+            "showRowTotals": false,
+            "showColumnTotals": false,
+            "disableDataElementAutoGroup": false,
+            "displayOptions": "{\"pivotMode\": \"pivot\", \"pivotedCategory\": null, \"afterSectionText\": \"\", \"beforeSectionText\": \"\"}",
+            "id": "ezHyN3Afvv4",
+            "attributeValues": []
+        },
+        {
+            "name": "RI-C & D & E & F",
+            "created": "2026-07-01T16:09:54.671",
+            "lastUpdated": "2026-07-01T16:21:21.852",
+            "translations": [],
+            "lastUpdatedBy": {
+                "id": "OWpyWSN8pWZ",
+                "code": null,
+                "name": "Isabela Ngowi",
+                "displayName": "Isabela Ngowi",
+                "username": "bella"
+            },
+            "dataSet": {
+                "id": "D8b6NdpAPFv"
+            },
+            "dataElements": [
+                {
+                    "id": "lmjlXdESFpK"
+                },
+                {
+                    "id": "kqaoGw8lMNX"
+                },
+                {
+                    "id": "EBfASP4Qie2"
+                },
+                {
+                    "id": "I4tn1B0EpY7"
+                },
+                {
+                    "id": "YCDtYbxcbyZ"
+                },
+                {
+                    "id": "jmrkvipyuKe"
+                },
+                {
+                    "id": "jKMk0zR0V5f"
+                }
+            ],
+            "indicators": [],
+            "greyedFields": [],
+            "sortOrder": 3,
+            "showRowTotals": false,
+            "showColumnTotals": false,
+            "disableDataElementAutoGroup": false,
+            "displayOptions": "{\"pivotMode\": \"pivot\", \"pivotedCategory\": null, \"afterSectionText\": \"\", \"beforeSectionText\": \"\"}",
+            "id": "wcjjEFUS8fd",
+            "attributeValues": []
+        }
+    ]
+}

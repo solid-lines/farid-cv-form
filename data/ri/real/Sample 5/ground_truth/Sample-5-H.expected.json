@@ -1,0 +1,69 @@
+{
+  "section": "H - Vaccine doses",
+  "fields": [
+    {
+      "label": "BCG | Issued",
+      "value": "4"
+    },
+    {
+      "label": "BCG | Returned",
+      "value": "4"
+    },
+    {
+      "label": "Penta | Issued",
+      "value": "10"
+    },
+    {
+      "label": "Penta | Returned",
+      "value": "3"
+    },
+    {
+      "label": "OPV | Issued",
+      "value": "8"
+    },
+    {
+      "label": "OPV | Returned",
+      "value": "1"
+    },
+    {
+      "label": "IPV | Issued",
+      "value": "7"
+    },
+    {
+      "label": "IPV | Returned",
+      "value": "7"
+    },
+    {
+      "label": "MR | Issued",
+      "value": "3"
+    },
+    {
+      "label": "MR | Returned",
+      "value": "2"
+    },
+    {
+      "label": "PCV | Issued",
+      "value": "5"
+    },
+    {
+      "label": "PCV | Returned",
+      "value": "1"
+    },
+    {
+      "label": "Rota | Issued",
+      "value": "9"
+    },
+    {
+      "label": "Rota | Returned",
+      "value": "1"
+    },
+    {
+      "label": "Td | Issued",
+      "value": "1"
+    },
+    {
+      "label": "Td | Returned",
+      "value": "1"
+    }
+  ]
+}

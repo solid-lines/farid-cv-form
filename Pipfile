@@ -1,0 +1,12 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+numpy = ">=1.26,<3"
+opencv-python-headless = ">=4.10,<5"
+ai-edge-litert = "*"
+
+[dev-packages]
+pytest = "*"

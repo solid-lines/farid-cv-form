@@ -1,0 +1,125 @@
+{
+  "section": "C - Vaccinations (0-5m)",
+  "fields": [
+    {
+      "label": "BCG | Boys",
+      "value": "7"
+    },
+    {
+      "label": "BCG | Girls",
+      "value": "6"
+    },
+    {
+      "label": "OPV 0 | Boys",
+      "value": "3"
+    },
+    {
+      "label": "OPV 0 | Girls",
+      "value": "5"
+    },
+    {
+      "label": "OPV 1 | Boys",
+      "value": "6"
+    },
+    {
+      "label": "OPV 1 | Girls",
+      "value": "9"
+    },
+    {
+      "label": "OPV 2 | Boys",
+      "value": "10"
+    },
+    {
+      "label": "OPV 2 | Girls",
+      "value": "3"
+    },
+    {
+      "label": "OPV 3 | Boys",
+      "value": "7"
+    },
+    {
+      "label": "OPV 3 | Girls",
+      "value": "7"
+    },
+    {
+      "label": "IPV 1 | Boys",
+      "value": "6"
+    },
+    {
+      "label": "IPV 1 | Girls",
+      "value": "1"
+    },
+    {
+      "label": "IPV 2 | Boys",
+      "value": "8"
+    },
+    {
+      "label": "IPV 2 | Girls",
+      "value": "8"
+    },
+    {
+      "label": "Penta 1 | Boys",
+      "value": "4"
+    },
+    {
+      "label": "Penta 1 | Girls",
+      "value": "1"
+    },
+    {
+      "label": "Penta 2 | Boys",
+      "value": "4"
+    },
+    {
+      "label": "Penta 2 | Girls",
+      "value": "5"
+    },
+    {
+      "label": "Penta 3 | Boys",
+      "value": "1"
+    },
+    {
+      "label": "Penta 3 | Girls",
+      "value": "10"
+    },
+    {
+      "label": "PCV 1 | Boys",
+      "value": "9"
+    },
+    {
+      "label": "PCV 1 | Girls",
+      "value": "4"
+    },
+    {
+      "label": "PCV 2 | Boys",
+      "value": "4"
+    },
+    {
+      "label": "PCV 2 | Girls",
+      "value": "4"
+    },
+    {
+      "label": "PCV 3 | Boys",
+      "value": "8"
+    },
+    {
+      "label": "PCV 3 | Girls",
+      "value": "9"
+    },
+    {
+      "label": "Rota 1 | Boys",
+      "value": "1"
+    },
+    {
+      "label": "Rota 1 | Girls",
+      "value": "2"
+    },
+    {
+      "label": "Rota 2 | Boys",
+      "value": "8"
+    },
+    {
+      "label": "Rota 2 | Girls",
+      "value": "2"
+    }
+  ]
+}

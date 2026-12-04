@@ -1,0 +1,125 @@
+{
+  "section": "E - Vaccinations (12-23m)",
+  "fields": [
+    {
+      "label": "OPV 1 | Boys",
+      "value": "8"
+    },
+    {
+      "label": "OPV 1 | Girls",
+      "value": "8"
+    },
+    {
+      "label": "OPV 2 | Boys",
+      "value": "3"
+    },
+    {
+      "label": "OPV 2 | Girls",
+      "value": "5"
+    },
+    {
+      "label": "OPV 3 | Boys",
+      "value": "5"
+    },
+    {
+      "label": "OPV 3 | Girls",
+      "value": "3"
+    },
+    {
+      "label": "IPV 1 | Boys",
+      "value": "8"
+    },
+    {
+      "label": "IPV 1 | Girls",
+      "value": "7"
+    },
+    {
+      "label": "IPV 2 | Boys",
+      "value": "3"
+    },
+    {
+      "label": "IPV 2 | Girls",
+      "value": "8"
+    },
+    {
+      "label": "Penta 1 | Boys",
+      "value": "6"
+    },
+    {
+      "label": "Penta 1 | Girls",
+      "value": "4"
+    },
+    {
+      "label": "Penta 2 | Boys",
+      "value": "3"
+    },
+    {
+      "label": "Penta 2 | Girls",
+      "value": "3"
+    },
+    {
+      "label": "Penta 3 | Boys",
+      "value": "8"
+    },
+    {
+      "label": "Penta 3 | Girls",
+      "value": "4"
+    },
+    {
+      "label": "PCV 1 | Boys",
+      "value": "3"
+    },
+    {
+      "label": "PCV 1 | Girls",
+      "value": "5"
+    },
+    {
+      "label": "PCV 2 | Boys",
+      "value": "8"
+    },
+    {
+      "label": "PCV 2 | Girls",
+      "value": "9"
+    },
+    {
+      "label": "PCV 3 | Boys",
+      "value": "10"
+    },
+    {
+      "label": "PCV 3 | Girls",
+      "value": "1"
+    },
+    {
+      "label": "Rota 1 | Boys",
+      "value": "10"
+    },
+    {
+      "label": "Rota 1 | Girls",
+      "value": "7"
+    },
+    {
+      "label": "Rota 2 | Boys",
+      "value": "6"
+    },
+    {
+      "label": "Rota 2 | Girls",
+      "value": "8"
+    },
+    {
+      "label": "MR 1 | Boys",
+      "value": "6"
+    },
+    {
+      "label": "MR 1 | Girls",
+      "value": "8"
+    },
+    {
+      "label": "MR 2 | Boys",
+      "value": "7"
+    },
+    {
+      "label": "MR 2 | Girls",
+      "value": "3"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "section": "G - Missed opportunities",
+  "fields": [
+    {
+      "label": "Long waiting times",
+      "value": "6"
+    },
+    {
+      "label": "Unwell child",
+      "value": "2"
+    },
+    {
+      "label": "Vaccine stockouts",
+      "value": "3"
+    },
+    {
+      "label": "Fear of injection",
+      "value": "5"
+    },
+    {
+      "label": "Need to open multi dose vial",
+      "value": "6"
+    },
+    {
+      "label": "Fear of adverse effect",
+      "value": "5"
+    },
+    {
+      "label": "Other",
+      "value": "4"
+    },
+    {
+      "label": "Caregiver refusal",
+      "value": "3"
+    }
+  ]
+}
